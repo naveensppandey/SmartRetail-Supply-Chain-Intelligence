@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartRetail Supply Chain Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #eef2f6;
+            color: #0f172a;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+        }
+
+        .pbi-canvas {
+            width: 1080px;
+            max-width: 100%;
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            overflow: hidden;
+        }
+
+        /* Header Banner */
+        .pbi-header {
+            background: #1e293b;
+            color: #ffffff;
+            padding: 12px 18px;
+            border-radius: 4px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .pbi-header h1 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+        }
+
+        .pbi-header span {
+            font-size: 0.8rem;
+            color: #94a3b8;
+        }
+
+        /* Main Grid Layout */
+        .pbi-layout {
+            display: grid;
+            grid-template-columns: 200px minmax(0, 1fr);
+            gap: 14px;
+            width: 100%;
+        }
+
+        /* Left Slicer Sidebar */
+        .slicer-sidebar {
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            width: 100%;
+        }
+
+        .slicer-title {
+            font-size: 0.78rem;
+            font-weight: 700;
+            color: #334155;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 3px;
+            margin-bottom: 6px;
+        }
+
+        .slicer-select {
+            width: 100%;
+            padding: 5px 6px;
+            font-size: 0.8rem;
+            border: 1px solid #cbd5e1;
+            border-radius: 3px;
+            background: #ffffff;
+            color: #1e293b;
+        }
+
+        .slicer-checkbox-list {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            font-size: 0.78rem;
+            color: #334155;
+        }
+
+        .slicer-checkbox-list label {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        /* Right Content Area */
+        .content-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            min-width: 0;
+            width: 100%;
+        }
+
+        /* Top 3 KPI Row */
+        .kpi-row {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            width: 100%;
+        }
+
+        .kpi-card {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            padding: 12px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .kpi-value {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: #1e3a8a;
+            margin-bottom: 2px;
+            line-height: 1.2;
+        }
+
+        .kpi-label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: #64748b;
+        }
+
+        /* Middle Charts Row */
+        .middle-charts {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 12px;
+            width: 100%;
+        }
+
+        .chart-box {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            padding: 10px;
+            width: 100%;
+            min-width: 0;
+        }
+
+        .chart-box-header {
+            font-size: 0.82rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 6px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .chart-canvas-wrapper {
+            position: relative;
+            height: 160px;
+            width: 100%;
+        }
+
+        /* Bottom Charts Row */
+        .bottom-charts {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pbi-canvas">
+        <!-- Header Banner -->
+        <div class="pbi-header">
+            <h1>SmartRetail Supply Chain Dashboard</h1>
+            <span>Power BI Executive View</span>
+        </div>
+
+        <div class="pbi-layout">
+            <!-- Left Slicer Sidebar -->
+            <div class="slicer-sidebar">
+                <div>
+                    <div class="slicer-title">Department</div>
+                    <select class="slicer-select">
+                        <option>All Departments</option>
+                        <option>Sports & Outdoors</option>
+                        <option>Electronics</option>
+                        <option>Apparel & Fashion</option>
+                        <option>Home & Kitchen</option>
+                    </select>
+                </div>
+
+                <div>
+                    <div class="slicer-title">Market Region</div>
+                    <div class="slicer-checkbox-list">
+                        <label><input type="checkbox" checked> North America</label>
+                        <label><input type="checkbox" checked> Europe</label>
+                        <label><input type="checkbox" checked> Asia-Pacific</label>
+                        <label><input type="checkbox" checked> LATAM</label>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="slicer-title">Delivery Status</div>
+                    <div class="slicer-checkbox-list">
+                        <label><input type="radio" name="deliv" checked> All Orders</label>
+                        <label><input type="radio" name="deliv"> On-Time Shipping</label>
+                        <label><input type="radio" name="deliv"> Late Delivery Risk</label>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="slicer-title">Warehouse Hub</div>
+                    <select class="slicer-select">
+                        <option>All Warehouses</option>
+                        <option>East Coast Hub</option>
+                        <option>Midwest Distribution</option>
+                        <option>West Coast Gateway</option>
+                        <option>European Central</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Content Area -->
+            <div class="content-grid">
+                <!-- Top KPI Row -->
+                <div class="kpi-row">
+                    <div class="kpi-card">
+                        <div class="kpi-value">$23.17M</div>
+                        <div class="kpi-label">Total Sales Revenue</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-value">$1544.94</div>
+                        <div class="kpi-label">Average Purchase Amount</div>
+                    </div>
+                    <div class="kpi-card">
+                        <div class="kpi-value">4.28 ★</div>
+                        <div class="kpi-label">Average Supplier Rating</div>
+                    </div>
+                </div>
+
+                <!-- Middle Charts Row -->
+                <div class="middle-charts">
+                    <div class="chart-box">
+                        <div class="chart-box-header">% of Orders by Shipping Status</div>
+                        <div class="chart-canvas-wrapper"><canvas id="donutShipping"></canvas></div>
+                    </div>
+                    <div class="chart-box">
+                        <div class="chart-box-header">Revenue by Category ($K)</div>
+                        <div class="chart-canvas-wrapper"><canvas id="barCatRevenue"></canvas></div>
+                    </div>
+                    <div class="chart-box">
+                        <div class="chart-box-header">Sales Quantity by Category</div>
+                        <div class="chart-canvas-wrapper"><canvas id="barCatQuantity"></canvas></div>
+                    </div>
+                </div>
+
+                <!-- Bottom Charts Row -->
+                <div class="bottom-charts">
+                    <div class="chart-box">
+                        <div class="chart-box-header">Revenue by Market Region ($K)</div>
+                        <div class="chart-canvas-wrapper" style="height: 155px;"><canvas id="hbarMarketRev"></canvas></div>
+                    </div>
+                    <div class="chart-box">
+                        <div class="chart-box-header">Sales Quantity by Market Region</div>
+                        <div class="chart-canvas-wrapper" style="height: 155px;"><canvas id="hbarMarketQty"></canvas></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Donut Chart: Shipping Status
+        new Chart(document.getElementById('donutShipping'), {
+            type: 'doughnut',
+            data: {
+                labels: ['On-Time', 'Late Risk'],
+                datasets: [{
+                    data: [55.8, 44.2],
+                    backgroundColor: ['#1d4ed8', '#e11d48'],
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 9 } } } }
+            }
+        });
+
+        // Bar Chart: Revenue by Category
+        new Chart(document.getElementById('barCatRevenue'), {
+            type: 'bar',
+            data: {
+                labels: ["Outdoor Gear", "Home Appliances", "Women's Apparel", "Footwear", "Smartphones & Accessories"],
+                datasets: [{
+                    data: [3363.5, 2533.6, 2517.7, 2432.3, 2368.9],
+                    backgroundColor: '#1d4ed8'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: { x: { ticks: { font: { size: 8 }, maxRotation: 0, autoSkip: false } } }
+            }
+        });
+
+        // Bar Chart: Quantity by Category
+        new Chart(document.getElementById('barCatQuantity'), {
+            type: 'bar',
+            data: {
+                labels: ["Outdoor Gear", "Home Appliances", "Women's Apparel", "Footwear", "Smartphones & Accessories"],
+                datasets: [{
+                    data: [9697, 9417, 9228, 9800, 10050],
+                    backgroundColor: '#1d4ed8'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: { x: { ticks: { font: { size: 8 }, maxRotation: 0, autoSkip: false } } }
+            }
+        });
+
+        // Horizontal Bar Chart: Market Revenue
+        new Chart(document.getElementById('hbarMarketRev'), {
+            type: 'bar',
+            data: {
+                labels: ["North America", "Europe", "Asia-Pacific", "LATAM"],
+                datasets: [{
+                    data: [8166.3, 6716.8, 4850.9, 3440.2],
+                    backgroundColor: '#1d4ed8'
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: { y: { ticks: { font: { size: 8.5 } } } }
+            }
+        });
+
+        // Horizontal Bar Chart: Market Quantity
+        new Chart(document.getElementById('hbarMarketQty'), {
+            type: 'bar',
+            data: {
+                labels: ["North America", "Europe", "Asia-Pacific", "LATAM"],
+                datasets: [{
+                    data: [34473, 28209, 20479, 14513],
+                    backgroundColor: '#1d4ed8'
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { display: false } },
+                scales: { y: { ticks: { font: { size: 8.5 } } } }
+            }
+        });
+    </script>
+</body>
+</html>

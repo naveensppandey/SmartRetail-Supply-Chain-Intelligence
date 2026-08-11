@@ -1,0 +1,11 @@
+supplier_id,supplier_name,country,lead_time_days,supplier_rating
+101,Apex Logistics & Supply,USA,5,4.8
+102,Global Tech Sourcing,China,12,4.2
+103,EuroTrans Logistics,Germany,8,4.6
+104,Pacific Freight Solutions,Vietnam,14,3.7
+105,AmeriCraft Manufacturing,USA,4,4.9
+106,SinoExport Group,China,15,3.5
+107,Nordic Supply Systems,Sweden,7,4.5
+108,IndoPacific Goods,India,10,4.1
+109,LatAm Logistics Co,Brazil,9,3.9
+110,Britannia Trade Distributors,UK,6,4.7

@@ -1,0 +1,501 @@
+order_id,order_date,product_id,product_name,category_name,quantity,sales_amount,order_profit,warehouse_name,stock_quantity,reorder_level,safety_stock,supplier_name,delay_days
+ORD-10501,2025-01-23,1030,Footwear Item #5,Footwear,1,327.29,57.08000000000001,West Coast Gateway Center,225,93,46,IndoPacific Goods,1
+ORD-10502,2025-04-11,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,6,2376.0,456.6599999999999,East Coast Logistics Hub,42,94,47,Nordic Supply Systems,0
+ORD-10503,2025-06-24,1016,Women's Apparel Item #1,Women's Apparel,6,2401.02,303.8799999999999,European Central Depot,131,54,27,Global Tech Sourcing,0
+ORD-10504,2025-12-22,1003,Fitness Equipment Item #3,Fitness Equipment,3,928.08,475.4100000000001,West Coast Gateway Center,236,41,20,Nordic Supply Systems,2
+ORD-10505,2025-11-03,1007,Consumer Electronics Item #2,Consumer Electronics,8,2016.4,256.4200000000001,European Central Depot,247,105,52,Britannia Trade Distributors,1
+ORD-10506,2025-01-07,1038,Office Supplies Item #3,Office Supplies,10,3110.1,1115.7,East Coast Logistics Hub,303,79,39,Pacific Freight Solutions,0
+ORD-10507,2025-08-12,1004,Fitness Equipment Item #4,Fitness Equipment,5,1359.3,15.1400000000001,West Coast Gateway Center,287,41,20,EuroTrans Logistics,3
+ORD-10508,2025-10-14,1010,Consumer Electronics Item #5,Consumer Electronics,7,951.09,166.7600000000001,Midwest Distribution Center,110,127,63,Apex Logistics & Supply,2
+ORD-10509,2025-06-21,1039,Office Supplies Item #4,Office Supplies,7,1267.0,568.4,Asia-Pacific Sorting Hub,93,97,48,SinoExport Group,3
+ORD-10510,2025-06-19,1040,Office Supplies Item #5,Office Supplies,4,497.48,195.84000000000003,Midwest Distribution Center,104,150,75,Pacific Freight Solutions,1
+ORD-10511,2025-04-12,1038,Office Supplies Item #3,Office Supplies,5,1555.05,557.85,East Coast Logistics Hub,122,79,39,SinoExport Group,1
+ORD-10512,2025-02-26,1002,Fitness Equipment Item #2,Fitness Equipment,4,486.12,72.34999999999997,European Central Depot,243,43,21,EuroTrans Logistics,0
+ORD-10513,2025-04-08,1005,Fitness Equipment Item #5,Fitness Equipment,9,990.99,224.85,Midwest Distribution Center,201,33,16,Global Tech Sourcing,3
+ORD-10514,2025-11-19,1010,Consumer Electronics Item #5,Consumer Electronics,3,407.61,30.71000000000004,Midwest Distribution Center,309,127,63,SinoExport Group,2
+ORD-10515,2025-09-23,1049,Outdoor Gear Item #4,Outdoor Gear,3,1040.07,300.3599999999999,West Coast Gateway Center,201,129,64,LatAm Logistics Co,0
+ORD-10516,2025-08-20,1003,Fitness Equipment Item #3,Fitness Equipment,7,2165.52,1001.0099999999998,Midwest Distribution Center,166,41,20,Pacific Freight Solutions,0
+ORD-10517,2025-10-26,1029,Footwear Item #4,Footwear,8,854.24,281.95,West Coast Gateway Center,328,142,71,LatAm Logistics Co,0
+ORD-10518,2025-02-12,1015,Men's Apparel Item #5,Men's Apparel,9,2296.26,666.5600000000002,East Coast Logistics Hub,289,109,54,AmeriCraft Manufacturing,2
+ORD-10519,2025-12-16,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,4,335.2,0.3999999999999772,West Coast Gateway Center,80,122,61,SinoExport Group,8
+ORD-10520,2025-12-01,1026,Footwear Item #1,Footwear,7,773.71,203.86,East Coast Logistics Hub,126,128,64,Britannia Trade Distributors,0
+ORD-10521,2025-12-24,1006,Consumer Electronics Item #1,Consumer Electronics,4,1036.56,311.5999999999999,Midwest Distribution Center,240,119,59,SinoExport Group,1
+ORD-10522,2025-08-06,1023,Home Appliances Item #3,Home Appliances,12,3359.64,201.19000000000003,Midwest Distribution Center,163,123,61,SinoExport Group,0
+ORD-10523,2025-07-20,1039,Office Supplies Item #4,Office Supplies,4,724.0,288.6,Asia-Pacific Sorting Hub,42,97,48,Britannia Trade Distributors,5
+ORD-10524,2025-12-19,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,1,83.8,12.670000000000002,Midwest Distribution Center,111,122,61,LatAm Logistics Co,2
+ORD-10525,2025-07-30,1001,Fitness Equipment Item #1,Fitness Equipment,3,879.45,183.6000000000001,West Coast Gateway Center,76,65,32,EuroTrans Logistics,2
+ORD-10526,2025-10-22,1046,Outdoor Gear Item #1,Outdoor Gear,10,3464.5,1135.27,Midwest Distribution Center,267,43,21,IndoPacific Goods,0
+ORD-10527,2025-08-24,1034,Toys & Games Item #4,Toys & Games,10,2013.7,814.0,Asia-Pacific Sorting Hub,56,76,38,SinoExport Group,0
+ORD-10528,2025-08-10,1027,Footwear Item #2,Footwear,7,2467.92,568.06,Midwest Distribution Center,301,34,17,Pacific Freight Solutions,0
+ORD-10529,2025-10-11,1005,Fitness Equipment Item #5,Fitness Equipment,6,660.66,249.0,European Central Depot,63,33,16,Pacific Freight Solutions,0
+ORD-10530,2025-07-24,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,7,2772.0,809.9699999999998,European Central Depot,15,94,47,IndoPacific Goods,2
+ORD-10531,2025-05-23,1016,Women's Apparel Item #1,Women's Apparel,3,1200.51,392.04,Midwest Distribution Center,320,54,27,IndoPacific Goods,2
+ORD-10532,2026-01-01,1029,Footwear Item #4,Footwear,11,1174.58,387.68,Midwest Distribution Center,120,142,71,SinoExport Group,8
+ORD-10533,2025-01-03,1020,Women's Apparel Item #5,Women's Apparel,7,1485.61,656.52,East Coast Logistics Hub,137,50,25,IndoPacific Goods,8
+ORD-10534,2025-12-07,1005,Fitness Equipment Item #5,Fitness Equipment,12,1321.32,431.93000000000006,East Coast Logistics Hub,32,33,16,Pacific Freight Solutions,1
+ORD-10535,2025-07-02,1008,Consumer Electronics Item #3,Consumer Electronics,3,408.03,205.73999999999995,Midwest Distribution Center,215,127,63,Pacific Freight Solutions,2
+ORD-10536,2025-11-03,1005,Fitness Equipment Item #5,Fitness Equipment,2,220.22,38.96000000000001,European Central Depot,301,33,16,Pacific Freight Solutions,3
+ORD-10537,2025-12-19,1009,Consumer Electronics Item #4,Consumer Electronics,11,4020.83,1183.5,Midwest Distribution Center,44,73,36,SinoExport Group,2
+ORD-10538,2025-03-05,1015,Men's Apparel Item #5,Men's Apparel,4,1020.56,347.27999999999986,Asia-Pacific Sorting Hub,134,109,54,Apex Logistics & Supply,0
+ORD-10539,2025-05-23,1039,Office Supplies Item #4,Office Supplies,11,1991.0,1092.3,West Coast Gateway Center,276,97,48,IndoPacific Goods,0
+ORD-10540,2025-12-18,1035,Toys & Games Item #5,Toys & Games,10,1104.0,606.2,Midwest Distribution Center,276,95,47,Apex Logistics & Supply,0
+ORD-10541,2025-10-31,1014,Men's Apparel Item #4,Men's Apparel,4,277.2,89.47999999999999,East Coast Logistics Hub,50,40,20,EuroTrans Logistics,5
+ORD-10542,2025-09-04,1029,Footwear Item #4,Footwear,6,640.68,243.49999999999997,West Coast Gateway Center,203,142,71,Pacific Freight Solutions,1
+ORD-10543,2025-02-12,1049,Outdoor Gear Item #4,Outdoor Gear,10,3466.9,654.52,European Central Depot,88,129,64,Nordic Supply Systems,0
+ORD-10544,2025-04-08,1009,Consumer Electronics Item #4,Consumer Electronics,1,365.53,89.30999999999995,Midwest Distribution Center,201,73,36,IndoPacific Goods,1
+ORD-10545,2025-07-17,1005,Fitness Equipment Item #5,Fitness Equipment,4,440.44,99.93,East Coast Logistics Hub,140,33,16,Nordic Supply Systems,1
+ORD-10546,2025-01-18,1028,Footwear Item #3,Footwear,11,4017.09,1367.4100000000003,Midwest Distribution Center,350,38,19,Pacific Freight Solutions,0
+ORD-10547,2025-12-31,1001,Fitness Equipment Item #1,Fitness Equipment,7,2052.05,17.990000000000236,East Coast Logistics Hub,51,65,32,Global Tech Sourcing,0
+ORD-10548,2025-07-30,1025,Home Appliances Item #5,Home Appliances,2,890.88,199.5600000000001,West Coast Gateway Center,186,101,50,Britannia Trade Distributors,1
+ORD-10549,2025-12-23,1001,Fitness Equipment Item #1,Fitness Equipment,9,2638.35,155.05000000000018,East Coast Logistics Hub,345,65,32,Global Tech Sourcing,0
+ORD-10550,2025-04-13,1029,Footwear Item #4,Footwear,12,1281.36,615.13,Midwest Distribution Center,108,142,71,Britannia Trade Distributors,2
+ORD-10551,2025-02-02,1006,Consumer Electronics Item #1,Consumer Electronics,1,259.14,64.94,East Coast Logistics Hub,130,119,59,Nordic Supply Systems,0
+ORD-10552,2025-01-04,1007,Consumer Electronics Item #2,Consumer Electronics,10,2520.5,194.5,Asia-Pacific Sorting Hub,146,105,52,Pacific Freight Solutions,2
+ORD-10553,2025-01-30,1024,Home Appliances Item #4,Home Appliances,6,728.94,263.70000000000005,European Central Depot,11,64,32,Nordic Supply Systems,1
+ORD-10554,2025-11-13,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,9,3564.0,506.79,West Coast Gateway Center,348,94,47,Pacific Freight Solutions,1
+ORD-10555,2025-09-06,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,12,1005.6,1.2000000000000457,Midwest Distribution Center,51,122,61,IndoPacific Goods,3
+ORD-10556,2025-03-15,1019,Women's Apparel Item #4,Women's Apparel,3,348.78,29.75999999999993,Midwest Distribution Center,54,65,32,Britannia Trade Distributors,0
+ORD-10557,2025-03-29,1035,Toys & Games Item #5,Toys & Games,2,220.8,88.12,Midwest Distribution Center,24,95,47,Pacific Freight Solutions,0
+ORD-10558,2025-09-09,1008,Consumer Electronics Item #3,Consumer Electronics,12,1632.12,659.7499999999998,Asia-Pacific Sorting Hub,124,127,63,EuroTrans Logistics,0
+ORD-10559,2025-04-30,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,5,1999.4,925.35,European Central Depot,158,128,64,LatAm Logistics Co,2
+ORD-10560,2025-02-01,1025,Home Appliances Item #5,Home Appliances,7,3118.08,854.3799999999999,East Coast Logistics Hub,173,101,50,Britannia Trade Distributors,1
+ORD-10561,2025-06-01,1035,Toys & Games Item #5,Toys & Games,8,883.2,352.48,West Coast Gateway Center,85,95,47,IndoPacific Goods,1
+ORD-10562,2025-11-20,1008,Consumer Electronics Item #3,Consumer Electronics,8,1088.08,439.8299999999999,Asia-Pacific Sorting Hub,202,127,63,AmeriCraft Manufacturing,0
+ORD-10563,2025-07-20,1050,Outdoor Gear Item #5,Outdoor Gear,11,4578.86,2158.83,European Central Depot,21,106,53,EuroTrans Logistics,0
+ORD-10564,2025-02-19,1019,Women's Apparel Item #4,Women's Apparel,6,697.56,24.649999999999864,Asia-Pacific Sorting Hub,37,65,32,Pacific Freight Solutions,0
+ORD-10565,2025-11-30,1014,Men's Apparel Item #4,Men's Apparel,6,415.8,134.21999999999997,Midwest Distribution Center,62,40,20,Pacific Freight Solutions,0
+ORD-10566,2025-03-02,1023,Home Appliances Item #3,Home Appliances,10,2799.7,307.6500000000001,Midwest Distribution Center,86,123,61,IndoPacific Goods,1
+ORD-10567,2025-08-26,1048,Outdoor Gear Item #3,Outdoor Gear,5,1179.15,141.0300000000001,East Coast Logistics Hub,198,77,38,Nordic Supply Systems,0
+ORD-10568,2025-10-31,1031,Toys & Games Item #1,Toys & Games,7,1309.7,484.7099999999999,East Coast Logistics Hub,340,88,44,AmeriCraft Manufacturing,0
+ORD-10569,2025-10-02,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,2,792.0,73.01999999999998,European Central Depot,309,94,47,Apex Logistics & Supply,3
+ORD-10570,2025-08-17,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,2,792.0,231.42,East Coast Logistics Hub,75,94,47,EuroTrans Logistics,0
+ORD-10571,2025-12-03,1024,Home Appliances Item #4,Home Appliances,4,485.96,127.19999999999992,Midwest Distribution Center,33,64,32,LatAm Logistics Co,0
+ORD-10572,2025-04-18,1023,Home Appliances Item #3,Home Appliances,11,3079.67,800.3600000000001,Asia-Pacific Sorting Hub,131,123,61,Britannia Trade Distributors,2
+ORD-10573,2025-10-09,1009,Consumer Electronics Item #4,Consumer Electronics,5,1827.65,537.9499999999999,European Central Depot,342,73,36,Britannia Trade Distributors,0
+ORD-10574,2025-07-10,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,7,139.93,56.280000000000015,Midwest Distribution Center,171,117,58,AmeriCraft Manufacturing,1
+ORD-10575,2025-02-15,1027,Footwear Item #2,Footwear,6,2115.36,592.6800000000001,West Coast Gateway Center,84,34,17,Global Tech Sourcing,2
+ORD-10576,2025-09-08,1012,Men's Apparel Item #2,Men's Apparel,9,1540.44,339.5200000000002,West Coast Gateway Center,302,63,31,LatAm Logistics Co,3
+ORD-10577,2025-07-26,1048,Outdoor Gear Item #3,Outdoor Gear,10,2358.3,517.8800000000001,Asia-Pacific Sorting Hub,142,77,38,LatAm Logistics Co,0
+ORD-10578,2025-11-08,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,12,239.88,72.50000000000003,Midwest Distribution Center,103,117,58,SinoExport Group,3
+ORD-10579,2025-06-10,1020,Women's Apparel Item #5,Women's Apparel,11,2334.53,1148.4000000000003,West Coast Gateway Center,49,50,25,Global Tech Sourcing,0
+ORD-10580,2025-09-12,1028,Footwear Item #3,Footwear,7,2556.33,870.1700000000001,Midwest Distribution Center,325,38,19,LatAm Logistics Co,0
+ORD-10581,2025-08-18,1034,Toys & Games Item #4,Toys & Games,11,2215.07,452.3900000000001,East Coast Logistics Hub,125,76,38,Britannia Trade Distributors,0
+ORD-10582,2025-03-02,1022,Home Appliances Item #2,Home Appliances,5,1601.45,463.18,Asia-Pacific Sorting Hub,160,39,19,Pacific Freight Solutions,8
+ORD-10583,2025-09-07,1003,Fitness Equipment Item #3,Fitness Equipment,6,1856.16,950.8200000000002,Asia-Pacific Sorting Hub,325,41,20,IndoPacific Goods,0
+ORD-10584,2025-09-21,1032,Toys & Games Item #2,Toys & Games,7,540.05,134.39999999999992,East Coast Logistics Hub,259,125,62,Pacific Freight Solutions,0
+ORD-10585,2025-08-13,1018,Women's Apparel Item #3,Women's Apparel,3,1053.84,468.79,European Central Depot,232,139,69,Global Tech Sourcing,1
+ORD-10586,2025-12-07,1003,Fitness Equipment Item #3,Fitness Equipment,2,618.72,224.1300000000001,Midwest Distribution Center,260,41,20,EuroTrans Logistics,0
+ORD-10587,2025-01-11,1009,Consumer Electronics Item #4,Consumer Electronics,3,1096.59,377.5999999999999,East Coast Logistics Hub,266,73,36,Global Tech Sourcing,0
+ORD-10588,2025-08-08,1019,Women's Apparel Item #4,Women's Apparel,10,1162.6,215.4699999999998,European Central Depot,271,65,32,AmeriCraft Manufacturing,0
+ORD-10589,2025-04-03,1046,Outdoor Gear Item #1,Outdoor Gear,10,3464.5,1135.27,Asia-Pacific Sorting Hub,127,43,21,Global Tech Sourcing,0
+ORD-10590,2025-12-25,1025,Home Appliances Item #5,Home Appliances,4,1781.76,577.3,Asia-Pacific Sorting Hub,228,101,50,Nordic Supply Systems,0
+ORD-10591,2025-01-21,1016,Women's Apparel Item #1,Women's Apparel,1,400.17,90.66000000000004,East Coast Logistics Hub,118,54,27,SinoExport Group,0
+ORD-10592,2025-03-08,1007,Consumer Electronics Item #2,Consumer Electronics,6,1512.3,267.93000000000006,Asia-Pacific Sorting Hub,311,105,52,Apex Logistics & Supply,1
+ORD-10593,2025-04-08,1008,Consumer Electronics Item #3,Consumer Electronics,12,1632.12,578.1399999999999,Asia-Pacific Sorting Hub,60,127,63,Apex Logistics & Supply,0
+ORD-10594,2025-12-31,1009,Consumer Electronics Item #4,Consumer Electronics,9,3289.77,1132.7999999999995,European Central Depot,197,73,36,Pacific Freight Solutions,0
+ORD-10595,2025-03-08,1011,Men's Apparel Item #1,Men's Apparel,1,161.42,5.239999999999981,West Coast Gateway Center,41,42,21,Britannia Trade Distributors,3
+ORD-10596,2025-07-19,1029,Footwear Item #4,Footwear,10,1067.8,459.22,European Central Depot,115,142,71,LatAm Logistics Co,0
+ORD-10597,2025-04-23,1047,Outdoor Gear Item #2,Outdoor Gear,12,4724.16,965.8999999999996,West Coast Gateway Center,292,111,55,LatAm Logistics Co,1
+ORD-10598,2025-04-18,1018,Women's Apparel Item #3,Women's Apparel,1,351.28,156.26,Midwest Distribution Center,333,139,69,Apex Logistics & Supply,0
+ORD-10599,2025-01-06,1019,Women's Apparel Item #4,Women's Apparel,4,465.04,62.94,East Coast Logistics Hub,100,65,32,SinoExport Group,0
+ORD-10600,2025-04-16,1025,Home Appliances Item #5,Home Appliances,4,1781.76,577.3,Asia-Pacific Sorting Hub,147,101,50,AmeriCraft Manufacturing,0
+ORD-10601,2025-08-24,1031,Toys & Games Item #1,Toys & Games,3,561.3,263.87,European Central Depot,301,88,44,Global Tech Sourcing,0
+ORD-10602,2025-08-07,1013,Men's Apparel Item #3,Men's Apparel,8,2928.8,894.44,Midwest Distribution Center,61,98,49,Global Tech Sourcing,0
+ORD-10603,2025-02-12,1049,Outdoor Gear Item #4,Outdoor Gear,3,1040.07,196.3599999999999,Midwest Distribution Center,16,129,64,Apex Logistics & Supply,0
+ORD-10604,2025-03-25,1031,Toys & Games Item #1,Toys & Games,6,1122.6,415.4699999999999,European Central Depot,89,88,44,Britannia Trade Distributors,0
+ORD-10605,2025-04-25,1033,Toys & Games Item #3,Toys & Games,4,1036.8,147.19999999999993,Midwest Distribution Center,207,104,52,Nordic Supply Systems,0
+ORD-10606,2025-02-22,1032,Toys & Games Item #2,Toys & Games,6,462.9,115.19999999999992,East Coast Logistics Hub,325,125,62,EuroTrans Logistics,0
+ORD-10607,2025-12-08,1039,Office Supplies Item #4,Office Supplies,10,1810.0,812.0,European Central Depot,188,97,48,EuroTrans Logistics,0
+ORD-10608,2025-07-19,1010,Consumer Electronics Item #5,Consumer Electronics,12,1630.44,204.3500000000001,West Coast Gateway Center,44,127,63,EuroTrans Logistics,0
+ORD-10609,2025-12-22,1021,Home Appliances Item #1,Home Appliances,10,1760.3,305.06999999999994,European Central Depot,80,64,32,IndoPacific Goods,0
+ORD-10610,2025-08-04,1025,Home Appliances Item #5,Home Appliances,12,5345.28,2266.44,Asia-Pacific Sorting Hub,130,101,50,Global Tech Sourcing,1
+ORD-10611,2025-03-15,1024,Home Appliances Item #4,Home Appliances,4,485.96,151.49999999999994,West Coast Gateway Center,124,64,32,EuroTrans Logistics,0
+ORD-10612,2025-09-02,1004,Fitness Equipment Item #4,Fitness Equipment,1,271.86,57.400000000000006,Asia-Pacific Sorting Hub,197,41,20,Global Tech Sourcing,2
+ORD-10613,2025-07-30,1048,Outdoor Gear Item #3,Outdoor Gear,8,1886.64,508.6400000000001,West Coast Gateway Center,156,77,38,LatAm Logistics Co,1
+ORD-10614,2025-05-13,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,12,1005.6,152.04000000000008,Asia-Pacific Sorting Hub,226,122,61,IndoPacific Goods,0
+ORD-10615,2025-10-14,1015,Men's Apparel Item #5,Men's Apparel,12,3061.68,1041.8299999999997,Midwest Distribution Center,254,109,54,Nordic Supply Systems,3
+ORD-10616,2025-06-21,1007,Consumer Electronics Item #2,Consumer Electronics,4,1008.2,178.62000000000012,West Coast Gateway Center,93,105,52,Global Tech Sourcing,3
+ORD-10617,2025-10-17,1016,Women's Apparel Item #1,Women's Apparel,10,4001.7,706.5499999999997,East Coast Logistics Hub,33,54,27,AmeriCraft Manufacturing,0
+ORD-10618,2025-12-26,1049,Outdoor Gear Item #4,Outdoor Gear,6,2080.14,496.7199999999998,West Coast Gateway Center,267,129,64,Nordic Supply Systems,0
+ORD-10619,2025-11-17,1011,Men's Apparel Item #1,Men's Apparel,12,1937.04,353.3899999999999,European Central Depot,120,42,21,EuroTrans Logistics,2
+ORD-10620,2025-03-09,1034,Toys & Games Item #4,Toys & Games,5,1006.85,306.31000000000006,European Central Depot,329,76,38,SinoExport Group,1
+ORD-10621,2025-01-08,1010,Consumer Electronics Item #5,Consumer Electronics,5,679.35,51.180000000000064,European Central Depot,54,127,63,Britannia Trade Distributors,0
+ORD-10622,2025-05-12,1012,Men's Apparel Item #2,Men's Apparel,11,1882.76,509.0999999999999,West Coast Gateway Center,73,63,31,IndoPacific Goods,0
+ORD-10623,2025-07-11,1024,Home Appliances Item #4,Home Appliances,11,1336.39,282.99,Asia-Pacific Sorting Hub,269,64,32,LatAm Logistics Co,0
+ORD-10624,2025-02-23,1036,Office Supplies Item #1,Office Supplies,7,1607.76,666.4399999999999,Midwest Distribution Center,301,140,70,Apex Logistics & Supply,0
+ORD-10625,2025-02-25,1007,Consumer Electronics Item #2,Consumer Electronics,7,1764.35,400.8,Midwest Distribution Center,215,105,52,Global Tech Sourcing,1
+ORD-10626,2025-11-24,1035,Toys & Games Item #5,Toys & Games,6,662.4,231.23999999999995,European Central Depot,26,95,47,EuroTrans Logistics,0
+ORD-10627,2025-11-22,1002,Fitness Equipment Item #2,Fitness Equipment,2,243.06,48.329999999999984,West Coast Gateway Center,45,43,21,Nordic Supply Systems,0
+ORD-10628,2025-06-02,1004,Fitness Equipment Item #4,Fitness Equipment,4,1087.44,120.86,European Central Depot,224,41,20,Global Tech Sourcing,1
+ORD-10629,2025-12-08,1036,Office Supplies Item #1,Office Supplies,6,1378.08,502.33,Midwest Distribution Center,17,140,70,Britannia Trade Distributors,0
+ORD-10630,2025-03-06,1047,Outdoor Gear Item #2,Outdoor Gear,11,4330.48,452.3599999999997,European Central Depot,59,111,55,Apex Logistics & Supply,0
+ORD-10631,2025-07-06,1013,Men's Apparel Item #3,Men's Apparel,5,1830.5,650.5500000000001,East Coast Logistics Hub,267,98,49,Britannia Trade Distributors,1
+ORD-10632,2025-08-23,1034,Toys & Games Item #4,Toys & Games,6,1208.22,427.99,East Coast Logistics Hub,293,76,38,SinoExport Group,3
+ORD-10633,2025-11-29,1007,Consumer Electronics Item #2,Consumer Electronics,10,2520.5,320.52999999999975,East Coast Logistics Hub,63,105,52,Global Tech Sourcing,0
+ORD-10634,2025-08-21,1027,Footwear Item #2,Footwear,2,705.12,162.3,Midwest Distribution Center,250,34,17,Pacific Freight Solutions,0
+ORD-10635,2025-05-26,1001,Fitness Equipment Item #1,Fitness Equipment,11,3224.65,350.7300000000005,Midwest Distribution Center,167,65,32,SinoExport Group,0
+ORD-10636,2025-06-21,1024,Home Appliances Item #4,Home Appliances,10,1214.9,257.26,Asia-Pacific Sorting Hub,133,64,32,LatAm Logistics Co,0
+ORD-10637,2025-09-22,1025,Home Appliances Item #5,Home Appliances,7,3118.08,1166.1899999999998,European Central Depot,60,101,50,EuroTrans Logistics,0
+ORD-10638,2025-02-17,1011,Men's Apparel Item #1,Men's Apparel,7,1129.94,262.64,Midwest Distribution Center,331,42,21,SinoExport Group,0
+ORD-10639,2025-12-01,1030,Footwear Item #5,Footwear,5,1636.45,367.23000000000025,Midwest Distribution Center,284,93,46,SinoExport Group,0
+ORD-10640,2025-02-22,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,8,159.92,40.33999999999999,Asia-Pacific Sorting Hub,72,117,58,Apex Logistics & Supply,0
+ORD-10641,2025-02-07,1007,Consumer Electronics Item #2,Consumer Electronics,11,2772.55,768.4600000000003,East Coast Logistics Hub,117,105,52,IndoPacific Goods,0
+ORD-10642,2025-01-17,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,6,1762.92,421.44000000000005,Asia-Pacific Sorting Hub,257,85,42,Britannia Trade Distributors,0
+ORD-10643,2025-03-20,1002,Fitness Equipment Item #2,Fitness Equipment,6,729.18,181.43999999999997,Asia-Pacific Sorting Hub,121,43,21,LatAm Logistics Co,0
+ORD-10644,2025-09-11,1023,Home Appliances Item #3,Home Appliances,9,2519.73,276.8799999999999,West Coast Gateway Center,108,123,61,LatAm Logistics Co,0
+ORD-10645,2025-09-07,1020,Women's Apparel Item #5,Women's Apparel,8,1697.84,580.5199999999999,Midwest Distribution Center,315,50,25,EuroTrans Logistics,0
+ORD-10646,2025-09-19,1005,Fitness Equipment Item #5,Fitness Equipment,10,1101.1,249.83999999999992,Midwest Distribution Center,160,33,16,IndoPacific Goods,3
+ORD-10647,2025-04-21,1012,Men's Apparel Item #2,Men's Apparel,6,1026.96,329.0400000000001,Midwest Distribution Center,170,63,31,SinoExport Group,1
+ORD-10648,2025-04-19,1005,Fitness Equipment Item #5,Fitness Equipment,2,220.22,38.96000000000001,West Coast Gateway Center,152,33,16,Nordic Supply Systems,1
+ORD-10649,2025-01-26,1021,Home Appliances Item #1,Home Appliances,8,1408.24,384.88,Midwest Distribution Center,150,64,32,SinoExport Group,2
+ORD-10650,2025-03-09,1037,Office Supplies Item #2,Office Supplies,1,62.7,13.770000000000003,European Central Depot,280,131,65,Apex Logistics & Supply,0
+ORD-10651,2025-06-10,1026,Footwear Item #1,Footwear,10,1105.3,346.5,Asia-Pacific Sorting Hub,211,128,64,Global Tech Sourcing,0
+ORD-10652,2025-01-06,1002,Fitness Equipment Item #2,Fitness Equipment,2,243.06,36.16999999999999,East Coast Logistics Hub,233,43,21,Pacific Freight Solutions,0
+ORD-10653,2025-01-25,1004,Fitness Equipment Item #4,Fitness Equipment,2,543.72,60.43000000000001,East Coast Logistics Hub,178,41,20,AmeriCraft Manufacturing,1
+ORD-10654,2025-08-17,1010,Consumer Electronics Item #5,Consumer Electronics,9,1222.83,92.12,European Central Depot,133,127,63,Britannia Trade Distributors,1
+ORD-10655,2025-05-05,1046,Outdoor Gear Item #1,Outdoor Gear,12,4157.4,1570.1999999999998,West Coast Gateway Center,48,43,21,Global Tech Sourcing,0
+ORD-10656,2025-06-10,1038,Office Supplies Item #3,Office Supplies,12,3732.12,965.62,Asia-Pacific Sorting Hub,345,79,39,LatAm Logistics Co,0
+ORD-10657,2025-05-23,1013,Men's Apparel Item #3,Men's Apparel,3,1098.3,390.3299999999999,Midwest Distribution Center,305,98,49,Nordic Supply Systems,0
+ORD-10658,2025-05-16,1031,Toys & Games Item #1,Toys & Games,9,1683.9,875.7900000000001,European Central Depot,191,88,44,LatAm Logistics Co,0
+ORD-10659,2025-04-07,1025,Home Appliances Item #5,Home Appliances,3,1336.32,299.3499999999999,Midwest Distribution Center,151,101,50,Nordic Supply Systems,1
+ORD-10660,2025-02-03,1003,Fitness Equipment Item #3,Fitness Equipment,5,1546.8,715.0100000000001,West Coast Gateway Center,327,41,20,Britannia Trade Distributors,1
+ORD-10661,2025-11-02,1014,Men's Apparel Item #4,Men's Apparel,12,831.6,434.76,West Coast Gateway Center,58,40,20,SinoExport Group,0
+ORD-10662,2025-08-22,1005,Fitness Equipment Item #5,Fitness Equipment,1,110.11,24.980000000000004,Midwest Distribution Center,229,33,16,EuroTrans Logistics,8
+ORD-10663,2025-05-07,1038,Office Supplies Item #3,Office Supplies,2,622.02,254.24,European Central Depot,18,79,39,Apex Logistics & Supply,1
+ORD-10664,2025-06-29,1048,Outdoor Gear Item #3,Outdoor Gear,11,2594.13,310.2600000000002,European Central Depot,139,77,38,SinoExport Group,0
+ORD-10665,2025-09-23,1031,Toys & Games Item #1,Toys & Games,3,561.3,207.73999999999995,West Coast Gateway Center,122,88,44,Global Tech Sourcing,0
+ORD-10666,2025-11-17,1013,Men's Apparel Item #3,Men's Apparel,9,3294.9,1335.73,East Coast Logistics Hub,145,98,49,Nordic Supply Systems,0
+ORD-10667,2025-08-10,1034,Toys & Games Item #4,Toys & Games,10,2013.7,612.6299999999999,Asia-Pacific Sorting Hub,157,76,38,SinoExport Group,0
+ORD-10668,2025-05-28,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,5,1469.1,351.1999999999998,West Coast Gateway Center,242,85,42,EuroTrans Logistics,0
+ORD-10669,2025-05-26,1004,Fitness Equipment Item #4,Fitness Equipment,2,543.72,60.43000000000001,Midwest Distribution Center,83,41,20,AmeriCraft Manufacturing,0
+ORD-10670,2025-02-20,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,5,99.95,25.210000000000008,European Central Depot,169,117,58,Nordic Supply Systems,0
+ORD-10671,2025-02-13,1036,Office Supplies Item #1,Office Supplies,10,2296.8,722.3800000000003,West Coast Gateway Center,289,140,70,Pacific Freight Solutions,0
+ORD-10672,2025-08-07,1046,Outdoor Gear Item #1,Outdoor Gear,7,2425.15,552.1800000000001,European Central Depot,246,43,21,SinoExport Group,3
+ORD-10673,2025-11-14,1038,Office Supplies Item #3,Office Supplies,1,311.01,80.47000000000003,West Coast Gateway Center,74,79,39,LatAm Logistics Co,0
+ORD-10674,2025-05-29,1007,Consumer Electronics Item #2,Consumer Electronics,12,3024.6,535.8600000000001,Asia-Pacific Sorting Hub,41,105,52,SinoExport Group,0
+ORD-10675,2025-11-18,1009,Consumer Electronics Item #4,Consumer Electronics,12,4386.36,1949.0399999999995,Midwest Distribution Center,258,73,36,Pacific Freight Solutions,0
+ORD-10676,2025-07-20,1031,Toys & Games Item #1,Toys & Games,2,374.2,157.19999999999996,Asia-Pacific Sorting Hub,217,88,44,Apex Logistics & Supply,8
+ORD-10677,2025-11-22,1040,Office Supplies Item #5,Office Supplies,3,373.11,128.22,European Central Depot,346,150,75,Global Tech Sourcing,0
+ORD-10678,2025-07-17,1032,Toys & Games Item #2,Toys & Games,8,617.2,61.01999999999998,West Coast Gateway Center,227,125,62,SinoExport Group,0
+ORD-10679,2025-03-13,1040,Office Supplies Item #5,Office Supplies,12,1492.44,363.6500000000002,East Coast Logistics Hub,151,150,75,IndoPacific Goods,5
+ORD-10680,2025-12-02,1005,Fitness Equipment Item #5,Fitness Equipment,8,880.88,287.96000000000004,Midwest Distribution Center,152,33,16,EuroTrans Logistics,2
+ORD-10681,2025-09-17,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,3,881.46,122.57000000000004,Asia-Pacific Sorting Hub,311,85,42,EuroTrans Logistics,2
+ORD-10682,2025-09-01,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,4,1175.28,222.19999999999996,European Central Depot,63,85,42,Global Tech Sourcing,0
+ORD-10683,2025-07-11,1003,Fitness Equipment Item #3,Fitness Equipment,3,928.08,382.6,European Central Depot,65,41,20,Global Tech Sourcing,0
+ORD-10684,2025-09-28,1015,Men's Apparel Item #5,Men's Apparel,2,510.28,148.11999999999995,Midwest Distribution Center,22,109,54,Pacific Freight Solutions,1
+ORD-10685,2025-11-25,1005,Fitness Equipment Item #5,Fitness Equipment,4,440.44,143.98000000000002,Midwest Distribution Center,302,33,16,SinoExport Group,3
+ORD-10686,2025-03-07,1025,Home Appliances Item #5,Home Appliances,2,890.88,377.74,Asia-Pacific Sorting Hub,265,101,50,Global Tech Sourcing,1
+ORD-10687,2025-02-08,1023,Home Appliances Item #3,Home Appliances,9,2519.73,150.88999999999987,Midwest Distribution Center,266,123,61,Global Tech Sourcing,1
+ORD-10688,2025-05-14,1002,Fitness Equipment Item #2,Fitness Equipment,6,729.18,181.43999999999997,West Coast Gateway Center,81,43,21,Apex Logistics & Supply,0
+ORD-10689,2025-08-02,1040,Office Supplies Item #5,Office Supplies,9,1119.33,272.74,West Coast Gateway Center,76,150,75,Apex Logistics & Supply,2
+ORD-10690,2025-04-11,1002,Fitness Equipment Item #2,Fitness Equipment,11,1336.83,332.6399999999999,East Coast Logistics Hub,292,43,21,Apex Logistics & Supply,0
+ORD-10691,2025-06-25,1040,Office Supplies Item #5,Office Supplies,1,124.37,42.74000000000001,West Coast Gateway Center,128,150,75,SinoExport Group,0
+ORD-10692,2025-01-30,1047,Outdoor Gear Item #2,Outdoor Gear,8,3149.44,801.4100000000003,East Coast Logistics Hub,154,111,55,Pacific Freight Solutions,0
+ORD-10693,2025-10-06,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,8,2350.56,326.8599999999999,East Coast Logistics Hub,122,85,42,Global Tech Sourcing,0
+ORD-10694,2025-01-28,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,7,2772.0,255.5699999999997,Asia-Pacific Sorting Hub,258,94,47,LatAm Logistics Co,0
+ORD-10695,2025-12-24,1047,Outdoor Gear Item #2,Outdoor Gear,11,4330.48,668.8899999999994,East Coast Logistics Hub,68,111,55,EuroTrans Logistics,0
+ORD-10696,2025-07-15,1025,Home Appliances Item #5,Home Appliances,8,3563.52,1510.96,East Coast Logistics Hub,124,101,50,IndoPacific Goods,1
+ORD-10697,2025-10-30,1039,Office Supplies Item #4,Office Supplies,1,181.0,81.2,West Coast Gateway Center,328,97,48,SinoExport Group,0
+ORD-10698,2025-08-06,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,3,251.4,12.870000000000005,Asia-Pacific Sorting Hub,249,122,61,AmeriCraft Manufacturing,1
+ORD-10699,2025-10-20,1050,Outdoor Gear Item #5,Outdoor Gear,1,416.26,133.82,West Coast Gateway Center,150,106,53,LatAm Logistics Co,0
+ORD-10700,2025-01-09,1017,Women's Apparel Item #2,Women's Apparel,1,321.49,21.22999999999999,European Central Depot,28,59,29,EuroTrans Logistics,0
+ORD-10701,2025-04-03,1036,Office Supplies Item #1,Office Supplies,5,1148.4,418.6100000000002,East Coast Logistics Hub,263,140,70,SinoExport Group,0
+ORD-10702,2025-01-22,1033,Toys & Games Item #3,Toys & Games,1,259.2,49.75999999999996,Asia-Pacific Sorting Hub,141,104,52,IndoPacific Goods,0
+ORD-10703,2025-05-02,1029,Footwear Item #4,Footwear,6,640.68,211.46,Asia-Pacific Sorting Hub,200,142,71,Global Tech Sourcing,0
+ORD-10704,2025-05-31,1022,Home Appliances Item #2,Home Appliances,3,960.87,325.94999999999993,West Coast Gateway Center,32,39,19,Nordic Supply Systems,0
+ORD-10705,2025-10-26,1038,Office Supplies Item #3,Office Supplies,11,3421.11,1227.2600000000002,Midwest Distribution Center,205,79,39,SinoExport Group,0
+ORD-10706,2025-03-04,1036,Office Supplies Item #1,Office Supplies,10,2296.8,722.3800000000003,Asia-Pacific Sorting Hub,347,140,70,Nordic Supply Systems,8
+ORD-10707,2025-03-01,1015,Men's Apparel Item #5,Men's Apparel,8,2041.12,694.5499999999997,West Coast Gateway Center,195,109,54,IndoPacific Goods,0
+ORD-10708,2025-07-28,1037,Office Supplies Item #2,Office Supplies,10,627.0,200.4,Asia-Pacific Sorting Hub,156,131,65,EuroTrans Logistics,2
+ORD-10709,2025-03-03,1012,Men's Apparel Item #2,Men's Apparel,5,855.8,103.04000000000008,East Coast Logistics Hub,250,63,31,IndoPacific Goods,0
+ORD-10710,2025-07-25,1025,Home Appliances Item #5,Home Appliances,12,5345.28,1731.91,West Coast Gateway Center,70,101,50,Nordic Supply Systems,1
+ORD-10711,2025-08-12,1029,Footwear Item #4,Footwear,8,854.24,410.09,European Central Depot,103,142,71,Nordic Supply Systems,2
+ORD-10712,2025-08-13,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,9,3598.92,945.8500000000004,European Central Depot,153,128,64,IndoPacific Goods,1
+ORD-10713,2025-04-02,1019,Women's Apparel Item #4,Women's Apparel,1,116.26,21.55,European Central Depot,230,65,32,SinoExport Group,0
+ORD-10714,2025-11-07,1015,Men's Apparel Item #5,Men's Apparel,4,1020.56,398.3,West Coast Gateway Center,82,109,54,EuroTrans Logistics,0
+ORD-10715,2025-01-14,1013,Men's Apparel Item #3,Men's Apparel,4,1464.4,520.44,European Central Depot,302,98,49,Apex Logistics & Supply,0
+ORD-10716,2025-02-14,1029,Footwear Item #4,Footwear,5,533.9,283.0,European Central Depot,191,142,71,Nordic Supply Systems,3
+ORD-10717,2025-08-10,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,12,1005.6,1.2000000000000457,West Coast Gateway Center,172,122,61,Global Tech Sourcing,2
+ORD-10718,2025-08-29,1025,Home Appliances Item #5,Home Appliances,8,3563.52,1332.7800000000002,Midwest Distribution Center,264,101,50,Pacific Freight Solutions,5
+ORD-10719,2025-12-30,1032,Toys & Games Item #2,Toys & Games,1,77.15,7.63000000000001,Asia-Pacific Sorting Hub,144,125,62,LatAm Logistics Co,0
+ORD-10720,2025-11-19,1019,Women's Apparel Item #4,Women's Apparel,10,1162.6,157.33999999999992,European Central Depot,288,65,32,IndoPacific Goods,1
+ORD-10721,2025-08-26,1016,Women's Apparel Item #1,Women's Apparel,11,4401.87,1437.4799999999996,East Coast Logistics Hub,187,54,27,Nordic Supply Systems,3
+ORD-10722,2025-04-21,1002,Fitness Equipment Item #2,Fitness Equipment,1,121.53,5.929999999999993,West Coast Gateway Center,175,43,21,AmeriCraft Manufacturing,0
+ORD-10723,2025-08-18,1015,Men's Apparel Item #5,Men's Apparel,4,1020.56,296.2499999999999,East Coast Logistics Hub,95,109,54,SinoExport Group,0
+ORD-10724,2025-12-27,1002,Fitness Equipment Item #2,Fitness Equipment,6,729.18,35.59999999999991,East Coast Logistics Hub,42,43,21,Nordic Supply Systems,1
+ORD-10725,2025-07-31,1019,Women's Apparel Item #4,Women's Apparel,9,1046.34,193.91999999999985,West Coast Gateway Center,16,65,32,EuroTrans Logistics,1
+ORD-10726,2025-05-20,1002,Fitness Equipment Item #2,Fitness Equipment,7,850.71,84.06999999999994,Midwest Distribution Center,77,43,21,Pacific Freight Solutions,2
+ORD-10727,2025-02-18,1001,Fitness Equipment Item #1,Fitness Equipment,4,1172.6,10.279999999999973,Asia-Pacific Sorting Hub,169,65,32,LatAm Logistics Co,0
+ORD-10728,2025-02-17,1031,Toys & Games Item #1,Toys & Games,7,1309.7,419.2299999999999,West Coast Gateway Center,152,88,44,Nordic Supply Systems,2
+ORD-10729,2025-04-25,1049,Outdoor Gear Item #4,Outdoor Gear,7,2426.83,822.1899999999998,East Coast Logistics Hub,238,129,64,LatAm Logistics Co,0
+ORD-10730,2025-02-12,1014,Men's Apparel Item #4,Men's Apparel,7,485.1,156.59000000000003,Asia-Pacific Sorting Hub,252,40,20,IndoPacific Goods,0
+ORD-10731,2025-07-28,1003,Fitness Equipment Item #3,Fitness Equipment,5,1546.8,715.0100000000001,Asia-Pacific Sorting Hub,297,41,20,SinoExport Group,0
+ORD-10732,2025-03-07,1007,Consumer Electronics Item #2,Consumer Electronics,3,756.15,58.35000000000002,East Coast Logistics Hub,72,105,52,Nordic Supply Systems,2
+ORD-10733,2025-01-05,1009,Consumer Electronics Item #4,Consumer Electronics,2,731.06,215.17999999999995,European Central Depot,160,73,36,LatAm Logistics Co,1
+ORD-10734,2025-07-10,1034,Toys & Games Item #4,Toys & Games,8,1610.96,409.5600000000002,Asia-Pacific Sorting Hub,117,76,38,Pacific Freight Solutions,0
+ORD-10735,2025-08-29,1021,Home Appliances Item #1,Home Appliances,1,176.03,30.510000000000005,Midwest Distribution Center,106,64,32,Nordic Supply Systems,0
+ORD-10736,2025-01-08,1036,Office Supplies Item #1,Office Supplies,5,1148.4,418.6100000000002,West Coast Gateway Center,228,140,70,Pacific Freight Solutions,3
+ORD-10737,2025-04-21,1038,Office Supplies Item #3,Office Supplies,3,933.03,288.06000000000006,East Coast Logistics Hub,298,79,39,EuroTrans Logistics,0
+ORD-10738,2025-03-28,1048,Outdoor Gear Item #3,Outdoor Gear,4,943.32,207.1500000000001,European Central Depot,56,77,38,Britannia Trade Distributors,2
+ORD-10739,2025-08-30,1033,Toys & Games Item #3,Toys & Games,5,1296.0,119.19999999999992,European Central Depot,70,104,52,IndoPacific Goods,0
+ORD-10740,2025-05-23,1039,Office Supplies Item #4,Office Supplies,7,1267.0,441.7000000000001,Midwest Distribution Center,236,97,48,Pacific Freight Solutions,0
+ORD-10741,2025-11-12,1030,Footwear Item #5,Footwear,7,2291.03,399.5700000000004,European Central Depot,101,93,46,SinoExport Group,0
+ORD-10742,2025-05-20,1017,Women's Apparel Item #2,Women's Apparel,11,3536.39,410.31,East Coast Logistics Hub,338,59,29,LatAm Logistics Co,0
+ORD-10743,2025-03-30,1031,Toys & Games Item #1,Toys & Games,12,2245.2,718.6799999999998,European Central Depot,63,88,44,Britannia Trade Distributors,1
+ORD-10744,2025-12-30,1008,Consumer Electronics Item #3,Consumer Electronics,6,816.06,411.4799999999999,European Central Depot,288,127,63,Apex Logistics & Supply,0
+ORD-10745,2025-01-08,1011,Men's Apparel Item #1,Men's Apparel,7,1129.94,262.64,West Coast Gateway Center,43,42,21,Britannia Trade Distributors,0
+ORD-10746,2025-01-02,1033,Toys & Games Item #3,Toys & Games,5,1296.0,119.19999999999992,Midwest Distribution Center,189,104,52,Nordic Supply Systems,3
+ORD-10747,2025-10-30,1047,Outdoor Gear Item #2,Outdoor Gear,3,1181.04,359.5799999999999,Midwest Distribution Center,121,111,55,Global Tech Sourcing,0
+ORD-10748,2025-07-14,1048,Outdoor Gear Item #3,Outdoor Gear,3,707.49,119.99,West Coast Gateway Center,81,77,38,EuroTrans Logistics,0
+ORD-10749,2025-10-24,1017,Women's Apparel Item #2,Women's Apparel,6,1928.94,30.91000000000008,European Central Depot,240,59,29,Global Tech Sourcing,3
+ORD-10750,2025-06-25,1028,Footwear Item #3,Footwear,2,730.38,102.53999999999996,West Coast Gateway Center,117,38,19,SinoExport Group,1
+ORD-10751,2025-12-04,1021,Home Appliances Item #1,Home Appliances,6,1056.18,288.6600000000001,Asia-Pacific Sorting Hub,332,64,32,SinoExport Group,0
+ORD-10752,2025-04-06,1020,Women's Apparel Item #5,Women's Apparel,8,1697.84,495.63,European Central Depot,243,50,25,EuroTrans Logistics,3
+ORD-10753,2025-04-30,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,7,586.6,30.03000000000003,West Coast Gateway Center,147,122,61,Nordic Supply Systems,1
+ORD-10754,2025-12-06,1013,Men's Apparel Item #3,Men's Apparel,1,366.1,166.72000000000003,Midwest Distribution Center,168,98,49,Britannia Trade Distributors,0
+ORD-10755,2025-05-01,1020,Women's Apparel Item #5,Women's Apparel,7,1485.61,730.8,East Coast Logistics Hub,135,50,25,AmeriCraft Manufacturing,0
+ORD-10756,2025-07-12,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,12,4752.0,1150.9199999999992,European Central Depot,59,94,47,Pacific Freight Solutions,2
+ORD-10757,2025-06-27,1039,Office Supplies Item #4,Office Supplies,11,1991.0,694.0999999999999,Asia-Pacific Sorting Hub,23,97,48,Nordic Supply Systems,1
+ORD-10758,2025-04-07,1005,Fitness Equipment Item #5,Fitness Equipment,4,440.44,121.95999999999998,Midwest Distribution Center,232,33,16,Pacific Freight Solutions,0
+ORD-10759,2025-12-16,1027,Footwear Item #2,Footwear,8,2820.48,790.24,Midwest Distribution Center,187,34,17,EuroTrans Logistics,3
+ORD-10760,2025-12-01,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,7,586.6,118.02000000000004,East Coast Logistics Hub,165,122,61,IndoPacific Goods,2
+ORD-10761,2025-04-02,1022,Home Appliances Item #2,Home Appliances,9,2882.61,833.73,West Coast Gateway Center,50,39,19,LatAm Logistics Co,0
+ORD-10762,2025-01-21,1028,Footwear Item #3,Footwear,8,2921.52,556.25,European Central Depot,197,38,19,Apex Logistics & Supply,0
+ORD-10763,2025-01-09,1012,Men's Apparel Item #2,Men's Apparel,6,1026.96,226.34000000000003,West Coast Gateway Center,335,63,31,AmeriCraft Manufacturing,0
+ORD-10764,2025-05-21,1047,Outdoor Gear Item #2,Outdoor Gear,8,3149.44,328.99000000000024,European Central Depot,134,111,55,EuroTrans Logistics,1
+ORD-10765,2025-09-20,1010,Consumer Electronics Item #5,Consumer Electronics,6,815.22,142.94000000000003,East Coast Logistics Hub,226,127,63,Britannia Trade Distributors,0
+ORD-10766,2025-11-12,1013,Men's Apparel Item #3,Men's Apparel,12,4393.2,2000.64,West Coast Gateway Center,201,98,49,Britannia Trade Distributors,1
+ORD-10767,2025-05-26,1039,Office Supplies Item #4,Office Supplies,1,181.0,72.14999999999999,Midwest Distribution Center,116,97,48,Nordic Supply Systems,2
+ORD-10768,2025-02-02,1015,Men's Apparel Item #5,Men's Apparel,12,3061.68,888.7399999999996,West Coast Gateway Center,245,109,54,Apex Logistics & Supply,3
+ORD-10769,2025-09-13,1029,Footwear Item #4,Footwear,9,961.02,461.35,European Central Depot,209,142,71,EuroTrans Logistics,0
+ORD-10770,2025-05-30,1048,Outdoor Gear Item #3,Outdoor Gear,8,1886.64,225.6400000000001,West Coast Gateway Center,25,77,38,LatAm Logistics Co,2
+ORD-10771,2025-10-03,1036,Office Supplies Item #1,Office Supplies,7,1607.76,425.2800000000001,Midwest Distribution Center,73,140,70,IndoPacific Goods,0
+ORD-10772,2025-04-22,1036,Office Supplies Item #1,Office Supplies,10,2296.8,837.2200000000005,West Coast Gateway Center,173,140,70,Nordic Supply Systems,2
+ORD-10773,2025-08-26,1026,Footwear Item #1,Footwear,8,884.24,232.99,European Central Depot,100,128,64,Pacific Freight Solutions,0
+ORD-10774,2025-04-07,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,10,3998.8,1650.7600000000002,European Central Depot,80,128,64,Nordic Supply Systems,0
+ORD-10775,2025-01-12,1037,Office Supplies Item #2,Office Supplies,9,564.3,123.92999999999996,East Coast Logistics Hub,108,131,65,IndoPacific Goods,2
+ORD-10776,2025-04-16,1009,Consumer Electronics Item #4,Consumer Electronics,8,2924.24,1153.1499999999996,East Coast Logistics Hub,318,73,36,AmeriCraft Manufacturing,0
+ORD-10777,2025-01-17,1016,Women's Apparel Item #1,Women's Apparel,9,3601.53,635.8900000000003,East Coast Logistics Hub,207,54,27,IndoPacific Goods,0
+ORD-10778,2025-01-31,1046,Outdoor Gear Item #1,Outdoor Gear,7,2425.15,915.95,European Central Depot,196,43,21,Apex Logistics & Supply,1
+ORD-10779,2025-07-31,1049,Outdoor Gear Item #4,Outdoor Gear,3,1040.07,352.3699999999999,Midwest Distribution Center,257,129,64,Global Tech Sourcing,1
+ORD-10780,2025-08-19,1022,Home Appliances Item #2,Home Appliances,10,3202.9,1086.51,European Central Depot,314,39,19,AmeriCraft Manufacturing,1
+ORD-10781,2025-06-06,1046,Outdoor Gear Item #1,Outdoor Gear,12,4157.4,946.5899999999996,Asia-Pacific Sorting Hub,160,43,21,EuroTrans Logistics,1
+ORD-10782,2025-01-07,1038,Office Supplies Item #3,Office Supplies,6,1866.06,389.51,Midwest Distribution Center,274,79,39,AmeriCraft Manufacturing,0
+ORD-10783,2025-09-26,1025,Home Appliances Item #5,Home Appliances,3,1336.32,366.1599999999999,Midwest Distribution Center,204,101,50,IndoPacific Goods,0
+ORD-10784,2025-08-24,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,12,4798.56,1261.13,West Coast Gateway Center,126,128,64,Pacific Freight Solutions,0
+ORD-10785,2025-01-29,1048,Outdoor Gear Item #3,Outdoor Gear,10,2358.3,164.1400000000001,East Coast Logistics Hub,136,77,38,LatAm Logistics Co,0
+ORD-10786,2025-05-23,1003,Fitness Equipment Item #3,Fitness Equipment,12,3712.32,1716.0200000000004,West Coast Gateway Center,42,41,20,Britannia Trade Distributors,3
+ORD-10787,2025-11-21,1035,Toys & Games Item #5,Toys & Games,4,441.6,176.24,West Coast Gateway Center,69,95,47,Apex Logistics & Supply,1
+ORD-10788,2025-11-22,1008,Consumer Electronics Item #3,Consumer Electronics,1,136.01,54.97999999999999,Midwest Distribution Center,218,127,63,IndoPacific Goods,0
+ORD-10789,2025-10-15,1016,Women's Apparel Item #1,Women's Apparel,11,4401.87,777.1999999999998,West Coast Gateway Center,67,54,27,SinoExport Group,0
+ORD-10790,2025-08-15,1049,Outdoor Gear Item #4,Outdoor Gear,11,3813.59,719.9699999999998,West Coast Gateway Center,103,129,64,Nordic Supply Systems,3
+ORD-10791,2025-12-11,1020,Women's Apparel Item #5,Women's Apparel,6,1273.38,562.73,Midwest Distribution Center,108,50,25,Britannia Trade Distributors,0
+ORD-10792,2025-05-15,1039,Office Supplies Item #4,Office Supplies,5,905.0,406.0,West Coast Gateway Center,84,97,48,Nordic Supply Systems,1
+ORD-10793,2025-07-01,1049,Outdoor Gear Item #4,Outdoor Gear,8,2773.52,800.97,East Coast Logistics Hub,19,129,64,Nordic Supply Systems,0
+ORD-10794,2025-04-13,1021,Home Appliances Item #1,Home Appliances,10,1760.3,129.03999999999996,Asia-Pacific Sorting Hub,235,64,32,LatAm Logistics Co,1
+ORD-10795,2025-05-24,1050,Outdoor Gear Item #5,Outdoor Gear,1,416.26,217.07,European Central Depot,38,106,53,Nordic Supply Systems,0
+ORD-10796,2025-03-19,1050,Outdoor Gear Item #5,Outdoor Gear,10,4162.6,1962.57,Midwest Distribution Center,297,106,53,Nordic Supply Systems,3
+ORD-10797,2025-07-04,1009,Consumer Electronics Item #4,Consumer Electronics,12,4386.36,1729.7199999999998,West Coast Gateway Center,104,73,36,Global Tech Sourcing,3
+ORD-10798,2025-07-22,1009,Consumer Electronics Item #4,Consumer Electronics,1,365.53,162.41999999999996,European Central Depot,40,73,36,Global Tech Sourcing,1
+ORD-10799,2025-11-21,1032,Toys & Games Item #2,Toys & Games,12,925.8,230.39999999999984,Asia-Pacific Sorting Hub,299,125,62,AmeriCraft Manufacturing,1
+ORD-10800,2025-12-17,1040,Office Supplies Item #5,Office Supplies,5,621.85,151.5200000000001,East Coast Logistics Hub,241,150,75,Pacific Freight Solutions,3
+ORD-10801,2025-10-22,1048,Outdoor Gear Item #3,Outdoor Gear,1,235.83,16.410000000000025,East Coast Logistics Hub,209,77,38,Nordic Supply Systems,1
+ORD-10802,2025-10-23,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,4,1599.52,660.3,Asia-Pacific Sorting Hub,115,128,64,Pacific Freight Solutions,0
+ORD-10803,2025-04-17,1021,Home Appliances Item #1,Home Appliances,5,880.15,196.54,Midwest Distribution Center,227,64,32,SinoExport Group,1
+ORD-10804,2025-04-17,1025,Home Appliances Item #5,Home Appliances,1,445.44,122.05,European Central Depot,234,101,50,Apex Logistics & Supply,1
+ORD-10805,2025-04-18,1034,Toys & Games Item #4,Toys & Games,8,1610.96,329.01,Midwest Distribution Center,193,76,38,Global Tech Sourcing,0
+ORD-10806,2025-08-04,1030,Footwear Item #5,Footwear,2,654.58,114.16000000000004,East Coast Logistics Hub,194,93,46,Apex Logistics & Supply,1
+ORD-10807,2025-11-28,1025,Home Appliances Item #5,Home Appliances,1,445.44,166.60000000000002,East Coast Logistics Hub,137,101,50,IndoPacific Goods,3
+ORD-10808,2025-08-01,1048,Outdoor Gear Item #3,Outdoor Gear,7,1650.81,362.52,West Coast Gateway Center,99,77,38,AmeriCraft Manufacturing,3
+ORD-10809,2025-07-26,1002,Fitness Equipment Item #2,Fitness Equipment,5,607.65,29.66999999999996,Midwest Distribution Center,174,43,21,IndoPacific Goods,0
+ORD-10810,2025-03-22,1025,Home Appliances Item #5,Home Appliances,1,445.44,144.32999999999998,Asia-Pacific Sorting Hub,124,101,50,Britannia Trade Distributors,0
+ORD-10811,2025-08-29,1039,Office Supplies Item #4,Office Supplies,3,543.0,243.6,West Coast Gateway Center,346,97,48,Apex Logistics & Supply,8
+ORD-10812,2025-03-15,1015,Men's Apparel Item #5,Men's Apparel,11,2806.54,1375.9899999999998,Midwest Distribution Center,58,109,54,LatAm Logistics Co,2
+ORD-10813,2025-10-23,1030,Footwear Item #5,Footwear,3,981.87,171.24000000000012,Asia-Pacific Sorting Hub,226,93,46,Britannia Trade Distributors,0
+ORD-10814,2025-01-18,1012,Men's Apparel Item #2,Men's Apparel,3,513.48,87.50000000000006,Midwest Distribution Center,175,63,31,Apex Logistics & Supply,3
+ORD-10815,2025-08-14,1030,Footwear Item #5,Footwear,12,3927.48,684.9700000000003,West Coast Gateway Center,345,93,46,Britannia Trade Distributors,2
+ORD-10816,2025-09-23,1030,Footwear Item #5,Footwear,2,654.58,114.16000000000004,West Coast Gateway Center,228,93,46,Global Tech Sourcing,0
+ORD-10817,2025-08-12,1009,Consumer Electronics Item #4,Consumer Electronics,9,3289.77,1297.2899999999995,West Coast Gateway Center,213,73,36,SinoExport Group,1
+ORD-10818,2025-09-29,1034,Toys & Games Item #4,Toys & Games,9,1812.33,551.3699999999999,Midwest Distribution Center,286,76,38,Britannia Trade Distributors,0
+ORD-10819,2025-08-06,1015,Men's Apparel Item #5,Men's Apparel,5,1275.7,625.45,Asia-Pacific Sorting Hub,215,109,54,EuroTrans Logistics,0
+ORD-10820,2025-06-09,1005,Fitness Equipment Item #5,Fitness Equipment,12,1321.32,233.74,Asia-Pacific Sorting Hub,314,33,16,AmeriCraft Manufacturing,0
+ORD-10821,2025-10-30,1026,Footwear Item #1,Footwear,4,442.12,94.39000000000004,European Central Depot,46,128,64,EuroTrans Logistics,2
+ORD-10822,2025-06-17,1029,Footwear Item #4,Footwear,11,1174.58,622.5999999999999,West Coast Gateway Center,276,142,71,EuroTrans Logistics,0
+ORD-10823,2025-06-24,1030,Footwear Item #5,Footwear,1,327.29,40.720000000000056,East Coast Logistics Hub,140,93,46,EuroTrans Logistics,0
+ORD-10824,2025-11-05,1034,Toys & Games Item #4,Toys & Games,4,805.48,204.7800000000001,East Coast Logistics Hub,231,76,38,Global Tech Sourcing,0
+ORD-10825,2025-02-12,1022,Home Appliances Item #2,Home Appliances,2,640.58,185.27,West Coast Gateway Center,134,39,19,Nordic Supply Systems,0
+ORD-10826,2025-12-08,1037,Office Supplies Item #2,Office Supplies,1,62.7,13.770000000000003,Asia-Pacific Sorting Hub,65,131,65,Nordic Supply Systems,3
+ORD-10827,2025-07-21,1046,Outdoor Gear Item #1,Outdoor Gear,6,2078.7,473.3,European Central Depot,245,43,21,Britannia Trade Distributors,0
+ORD-10828,2025-11-19,1014,Men's Apparel Item #4,Men's Apparel,2,138.6,58.6,Midwest Distribution Center,221,40,20,Britannia Trade Distributors,0
+ORD-10829,2025-08-23,1018,Women's Apparel Item #3,Women's Apparel,3,1053.84,521.4799999999999,East Coast Logistics Hub,295,139,69,IndoPacific Goods,1
+ORD-10830,2025-04-27,1022,Home Appliances Item #2,Home Appliances,5,1601.45,703.4,Asia-Pacific Sorting Hub,56,39,19,SinoExport Group,0
+ORD-10831,2025-03-23,1022,Home Appliances Item #2,Home Appliances,6,1921.74,844.0799999999999,West Coast Gateway Center,67,39,19,IndoPacific Goods,0
+ORD-10832,2025-02-16,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,5,1980.0,479.55,Midwest Distribution Center,184,94,47,Global Tech Sourcing,0
+ORD-10833,2025-04-26,1040,Office Supplies Item #5,Office Supplies,1,124.37,42.74000000000001,East Coast Logistics Hub,290,150,75,Britannia Trade Distributors,0
+ORD-10834,2025-06-01,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,1,399.88,105.08999999999996,Midwest Distribution Center,257,128,64,Pacific Freight Solutions,0
+ORD-10835,2025-07-06,1037,Office Supplies Item #2,Office Supplies,7,438.9,140.27999999999997,West Coast Gateway Center,196,131,65,Nordic Supply Systems,0
+ORD-10836,2025-02-19,1016,Women's Apparel Item #1,Women's Apparel,9,3601.53,815.9700000000003,Asia-Pacific Sorting Hub,63,54,27,LatAm Logistics Co,0
+ORD-10837,2025-11-13,1018,Women's Apparel Item #3,Women's Apparel,8,2810.24,969.0699999999996,East Coast Logistics Hub,233,139,69,Britannia Trade Distributors,3
+ORD-10838,2025-05-22,1010,Consumer Electronics Item #5,Consumer Electronics,12,1630.44,448.9200000000001,West Coast Gateway Center,316,127,63,Global Tech Sourcing,0
+ORD-10839,2025-09-18,1020,Women's Apparel Item #5,Women's Apparel,3,636.69,185.86,Midwest Distribution Center,310,50,25,SinoExport Group,1
+ORD-10840,2025-03-24,1005,Fitness Equipment Item #5,Fitness Equipment,4,440.44,77.91000000000003,European Central Depot,101,33,16,LatAm Logistics Co,1
+ORD-10841,2025-12-23,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,3,251.4,25.44,European Central Depot,103,122,61,Nordic Supply Systems,0
+ORD-10842,2025-02-18,1023,Home Appliances Item #3,Home Appliances,1,279.97,16.77000000000001,West Coast Gateway Center,41,123,61,Global Tech Sourcing,1
+ORD-10843,2025-07-11,1020,Women's Apparel Item #5,Women's Apparel,3,636.69,281.37,Asia-Pacific Sorting Hub,335,50,25,Apex Logistics & Supply,0
+ORD-10844,2025-03-18,1012,Men's Apparel Item #2,Men's Apparel,1,171.16,20.610000000000014,Midwest Distribution Center,29,63,31,IndoPacific Goods,5
+ORD-10845,2025-02-21,1012,Men's Apparel Item #2,Men's Apparel,4,684.64,82.43000000000006,Asia-Pacific Sorting Hub,89,63,31,Britannia Trade Distributors,0
+ORD-10846,2025-05-07,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,3,881.46,166.64999999999998,East Coast Logistics Hub,261,85,42,LatAm Logistics Co,0
+ORD-10847,2025-09-24,1049,Outdoor Gear Item #4,Outdoor Gear,11,3813.59,1101.33,East Coast Logistics Hub,279,129,64,Britannia Trade Distributors,0
+ORD-10848,2025-07-13,1019,Women's Apparel Item #4,Women's Apparel,8,930.08,218.88,European Central Depot,261,65,32,Nordic Supply Systems,8
+ORD-10849,2025-02-15,1004,Fitness Equipment Item #4,Fitness Equipment,10,2718.6,30.2800000000002,East Coast Logistics Hub,287,41,20,LatAm Logistics Co,0
+ORD-10850,2025-04-02,1004,Fitness Equipment Item #4,Fitness Equipment,11,2990.46,631.4000000000001,Asia-Pacific Sorting Hub,119,41,20,Nordic Supply Systems,1
+ORD-10851,2025-04-16,1040,Office Supplies Item #5,Office Supplies,5,621.85,244.80000000000007,East Coast Logistics Hub,133,150,75,Apex Logistics & Supply,0
+ORD-10852,2025-05-07,1003,Fitness Equipment Item #3,Fitness Equipment,7,2165.52,676.19,Midwest Distribution Center,330,41,20,EuroTrans Logistics,1
+ORD-10853,2025-11-04,1018,Women's Apparel Item #3,Women's Apparel,11,3864.08,1525.6799999999998,European Central Depot,31,139,69,Pacific Freight Solutions,0
+ORD-10854,2025-03-27,1005,Fitness Equipment Item #5,Fitness Equipment,11,1211.21,274.81999999999994,Asia-Pacific Sorting Hub,155,33,16,EuroTrans Logistics,3
+ORD-10855,2025-09-23,1036,Office Supplies Item #1,Office Supplies,8,1837.44,577.9000000000002,Midwest Distribution Center,65,140,70,IndoPacific Goods,0
+ORD-10856,2025-01-22,1029,Footwear Item #4,Footwear,4,427.12,183.69000000000003,European Central Depot,32,142,71,EuroTrans Logistics,0
+ORD-10857,2025-05-30,1004,Fitness Equipment Item #4,Fitness Equipment,4,1087.44,175.23000000000013,European Central Depot,331,41,20,Nordic Supply Systems,0
+ORD-10858,2025-01-30,1011,Men's Apparel Item #1,Men's Apparel,11,1775.62,412.7199999999998,Asia-Pacific Sorting Hub,219,42,21,EuroTrans Logistics,0
+ORD-10859,2025-10-16,1015,Men's Apparel Item #5,Men's Apparel,7,1785.98,518.4299999999998,European Central Depot,71,109,54,Apex Logistics & Supply,1
+ORD-10860,2025-11-12,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,8,3199.04,1320.61,West Coast Gateway Center,261,128,64,Nordic Supply Systems,0
+ORD-10861,2025-03-31,1015,Men's Apparel Item #5,Men's Apparel,5,1275.7,561.6600000000001,West Coast Gateway Center,198,109,54,EuroTrans Logistics,2
+ORD-10862,2025-08-04,1009,Consumer Electronics Item #4,Consumer Electronics,8,2924.24,860.7199999999998,Midwest Distribution Center,237,73,36,SinoExport Group,0
+ORD-10863,2025-12-04,1013,Men's Apparel Item #3,Men's Apparel,8,2928.8,748.0,Midwest Distribution Center,219,98,49,Britannia Trade Distributors,0
+ORD-10864,2025-06-22,1027,Footwear Item #2,Footwear,11,3878.16,504.8599999999997,Midwest Distribution Center,274,34,17,Apex Logistics & Supply,0
+ORD-10865,2025-04-12,1037,Office Supplies Item #2,Office Supplies,7,438.9,140.27999999999997,European Central Depot,249,131,65,EuroTrans Logistics,0
+ORD-10866,2025-01-11,1003,Fitness Equipment Item #3,Fitness Equipment,1,309.36,127.53000000000004,East Coast Logistics Hub,56,41,20,Global Tech Sourcing,1
+ORD-10867,2025-12-27,1038,Office Supplies Item #3,Office Supplies,5,1555.05,480.1,European Central Depot,61,79,39,IndoPacific Goods,0
+ORD-10868,2025-05-08,1036,Office Supplies Item #1,Office Supplies,11,2526.48,1047.27,West Coast Gateway Center,237,140,70,IndoPacific Goods,0
+ORD-10869,2025-08-18,1029,Footwear Item #4,Footwear,8,854.24,281.95,Asia-Pacific Sorting Hub,186,142,71,Britannia Trade Distributors,2
+ORD-10870,2025-12-31,1008,Consumer Electronics Item #3,Consumer Electronics,6,816.06,248.26999999999987,West Coast Gateway Center,263,127,63,Pacific Freight Solutions,3
+ORD-10871,2025-01-27,1002,Fitness Equipment Item #2,Fitness Equipment,12,1458.36,217.04,West Coast Gateway Center,144,43,21,IndoPacific Goods,0
+ORD-10872,2025-10-21,1003,Fitness Equipment Item #3,Fitness Equipment,5,1546.8,560.33,Asia-Pacific Sorting Hub,112,41,20,EuroTrans Logistics,0
+ORD-10873,2025-05-14,1027,Footwear Item #2,Footwear,8,2820.48,508.1899999999998,Midwest Distribution Center,146,34,17,SinoExport Group,1
+ORD-10874,2025-04-01,1009,Consumer Electronics Item #4,Consumer Electronics,2,731.06,288.29,Midwest Distribution Center,302,73,36,Global Tech Sourcing,0
+ORD-10875,2025-08-24,1005,Fitness Equipment Item #5,Fitness Equipment,11,1211.21,456.5,Asia-Pacific Sorting Hub,323,33,16,EuroTrans Logistics,0
+ORD-10876,2025-02-10,1028,Footwear Item #3,Footwear,6,2191.14,307.6299999999999,Midwest Distribution Center,108,38,19,Pacific Freight Solutions,0
+ORD-10877,2025-02-10,1029,Footwear Item #4,Footwear,4,427.12,183.69000000000003,Asia-Pacific Sorting Hub,83,142,71,EuroTrans Logistics,1
+ORD-10878,2025-11-04,1011,Men's Apparel Item #1,Men's Apparel,9,1452.78,192.39999999999984,Asia-Pacific Sorting Hub,121,42,21,Nordic Supply Systems,1
+ORD-10879,2025-06-26,1005,Fitness Equipment Item #5,Fitness Equipment,10,1101.1,249.83999999999992,East Coast Logistics Hub,50,33,16,Apex Logistics & Supply,0
+ORD-10880,2025-05-15,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,8,3168.0,608.8799999999997,East Coast Logistics Hub,255,94,47,Britannia Trade Distributors,0
+ORD-10881,2025-06-16,1023,Home Appliances Item #3,Home Appliances,8,2239.76,246.1200000000001,European Central Depot,241,123,61,Nordic Supply Systems,0
+ORD-10882,2025-08-11,1010,Consumer Electronics Item #5,Consumer Electronics,3,407.61,30.71000000000004,West Coast Gateway Center,104,127,63,Nordic Supply Systems,1
+ORD-10883,2025-11-07,1018,Women's Apparel Item #3,Women's Apparel,7,2458.96,970.89,Midwest Distribution Center,91,139,69,Pacific Freight Solutions,0
+ORD-10884,2025-04-21,1016,Women's Apparel Item #1,Women's Apparel,8,3201.36,1045.44,European Central Depot,167,54,27,LatAm Logistics Co,0
+ORD-10885,2025-10-17,1047,Outdoor Gear Item #2,Outdoor Gear,2,787.36,239.72000000000003,Midwest Distribution Center,238,111,55,SinoExport Group,2
+ORD-10886,2025-06-19,1018,Women's Apparel Item #3,Women's Apparel,3,1053.84,468.79,West Coast Gateway Center,333,139,69,LatAm Logistics Co,0
+ORD-10887,2025-03-17,1021,Home Appliances Item #1,Home Appliances,2,352.06,25.80999999999997,East Coast Logistics Hub,261,64,32,LatAm Logistics Co,1
+ORD-10888,2025-01-31,1046,Outdoor Gear Item #1,Outdoor Gear,4,1385.8,454.11,West Coast Gateway Center,334,43,21,EuroTrans Logistics,0
+ORD-10889,2025-11-27,1039,Office Supplies Item #4,Office Supplies,10,1810.0,631.0,Midwest Distribution Center,71,97,48,LatAm Logistics Co,0
+ORD-10890,2025-03-15,1001,Fitness Equipment Item #1,Fitness Equipment,1,293.15,61.19999999999999,West Coast Gateway Center,343,65,32,AmeriCraft Manufacturing,0
+ORD-10891,2025-05-21,1039,Office Supplies Item #4,Office Supplies,5,905.0,451.25,West Coast Gateway Center,320,97,48,IndoPacific Goods,1
+ORD-10892,2025-01-14,1010,Consumer Electronics Item #5,Consumer Electronics,11,1494.57,262.04999999999995,European Central Depot,212,127,63,SinoExport Group,2
+ORD-10893,2025-02-04,1004,Fitness Equipment Item #4,Fitness Equipment,3,815.58,172.20000000000005,European Central Depot,277,41,20,EuroTrans Logistics,2
+ORD-10894,2025-09-26,1032,Toys & Games Item #2,Toys & Games,11,848.65,83.89999999999998,Asia-Pacific Sorting Hub,89,125,62,Nordic Supply Systems,0
+ORD-10895,2025-11-26,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,8,3199.04,1480.56,East Coast Logistics Hub,31,128,64,LatAm Logistics Co,1
+ORD-10896,2025-05-29,1026,Footwear Item #1,Footwear,1,110.53,18.070000000000007,Asia-Pacific Sorting Hub,291,128,64,Apex Logistics & Supply,0
+ORD-10897,2025-03-19,1033,Toys & Games Item #3,Toys & Games,11,2851.2,262.24,European Central Depot,154,104,52,EuroTrans Logistics,0
+ORD-10898,2025-01-15,1026,Footwear Item #1,Footwear,10,1105.3,125.44000000000004,West Coast Gateway Center,217,128,64,Global Tech Sourcing,3
+ORD-10899,2025-06-05,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,8,3168.0,925.6799999999998,Asia-Pacific Sorting Hub,341,94,47,Pacific Freight Solutions,0
+ORD-10900,2025-07-18,1022,Home Appliances Item #2,Home Appliances,8,2562.32,741.0900000000001,European Central Depot,318,39,19,Pacific Freight Solutions,0
+ORD-10901,2025-01-16,1040,Office Supplies Item #5,Office Supplies,1,124.37,36.52000000000001,East Coast Logistics Hub,10,150,75,Global Tech Sourcing,0
+ORD-10902,2025-08-02,1048,Outdoor Gear Item #3,Outdoor Gear,5,1179.15,317.9000000000001,East Coast Logistics Hub,71,77,38,SinoExport Group,0
+ORD-10903,2025-02-27,1002,Fitness Equipment Item #2,Fitness Equipment,12,1458.36,289.9599999999998,Midwest Distribution Center,243,43,21,IndoPacific Goods,0
+ORD-10904,2025-07-13,1014,Men's Apparel Item #4,Men's Apparel,1,69.3,25.84,European Central Depot,231,40,20,Global Tech Sourcing,1
+ORD-10905,2025-05-17,1046,Outdoor Gear Item #1,Outdoor Gear,11,3810.95,1439.35,European Central Depot,106,43,21,AmeriCraft Manufacturing,0
+ORD-10906,2025-07-06,1032,Toys & Games Item #2,Toys & Games,10,771.5,114.85000000000002,East Coast Logistics Hub,243,125,62,Pacific Freight Solutions,3
+ORD-10907,2025-07-25,1023,Home Appliances Item #3,Home Appliances,8,2239.76,358.10000000000014,Midwest Distribution Center,159,123,61,Nordic Supply Systems,2
+ORD-10908,2025-08-27,1009,Consumer Electronics Item #4,Consumer Electronics,9,3289.77,1297.2899999999995,West Coast Gateway Center,31,73,36,SinoExport Group,0
+ORD-10909,2025-08-03,1009,Consumer Electronics Item #4,Consumer Electronics,9,3289.77,803.8299999999995,European Central Depot,31,73,36,Pacific Freight Solutions,0
+ORD-10910,2025-07-11,1032,Toys & Games Item #2,Toys & Games,9,694.35,68.64999999999998,West Coast Gateway Center,122,125,62,Global Tech Sourcing,0
+ORD-10911,2025-09-16,1049,Outdoor Gear Item #4,Outdoor Gear,8,2773.52,939.64,East Coast Logistics Hub,46,129,64,Pacific Freight Solutions,1
+ORD-10912,2025-03-03,1002,Fitness Equipment Item #2,Fitness Equipment,3,364.59,90.71999999999996,East Coast Logistics Hub,44,43,21,Apex Logistics & Supply,0
+ORD-10913,2025-11-14,1024,Home Appliances Item #4,Home Appliances,11,1336.39,216.17000000000007,West Coast Gateway Center,313,64,32,Pacific Freight Solutions,1
+ORD-10914,2025-12-19,1049,Outdoor Gear Item #4,Outdoor Gear,11,3813.59,910.65,East Coast Logistics Hub,23,129,64,LatAm Logistics Co,0
+ORD-10915,2025-06-22,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,10,199.9,60.420000000000016,European Central Depot,27,117,58,Global Tech Sourcing,1
+ORD-10916,2025-02-05,1044,Smartphones & Accessories Item #4,Smartphones & Accessories,8,670.4,67.84000000000003,Asia-Pacific Sorting Hub,299,122,61,Apex Logistics & Supply,0
+ORD-10917,2025-11-04,1019,Women's Apparel Item #4,Women's Apparel,7,813.82,191.52,East Coast Logistics Hub,89,65,32,EuroTrans Logistics,0
+ORD-10918,2025-04-04,1050,Outdoor Gear Item #5,Outdoor Gear,6,2497.56,802.9100000000001,East Coast Logistics Hub,262,106,53,Nordic Supply Systems,3
+ORD-10919,2025-07-07,1037,Office Supplies Item #2,Office Supplies,1,62.7,13.770000000000003,European Central Depot,198,131,65,Apex Logistics & Supply,2
+ORD-10920,2025-09-17,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,3,881.46,210.72000000000003,European Central Depot,22,85,42,SinoExport Group,0
+ORD-10921,2025-03-01,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,4,1175.28,222.19999999999996,Asia-Pacific Sorting Hub,85,85,42,EuroTrans Logistics,2
+ORD-10922,2025-03-12,1038,Office Supplies Item #3,Office Supplies,4,1244.04,321.8699999999999,East Coast Logistics Hub,119,79,39,LatAm Logistics Co,0
+ORD-10923,2025-02-04,1010,Consumer Electronics Item #5,Consumer Electronics,9,1222.83,336.68999999999994,Asia-Pacific Sorting Hub,299,127,63,EuroTrans Logistics,3
+ORD-10924,2025-04-09,1003,Fitness Equipment Item #3,Fitness Equipment,7,2165.52,784.46,European Central Depot,320,41,20,SinoExport Group,2
+ORD-10925,2025-05-28,1011,Men's Apparel Item #1,Men's Apparel,2,322.84,26.60999999999996,Asia-Pacific Sorting Hub,317,42,21,Pacific Freight Solutions,0
+ORD-10926,2025-10-02,1018,Women's Apparel Item #3,Women's Apparel,5,1756.4,693.4900000000001,West Coast Gateway Center,271,139,69,IndoPacific Goods,0
+ORD-10927,2025-12-21,1009,Consumer Electronics Item #4,Consumer Electronics,6,2193.18,535.8799999999999,West Coast Gateway Center,274,73,36,IndoPacific Goods,0
+ORD-10928,2025-06-06,1016,Women's Apparel Item #1,Women's Apparel,6,2401.02,303.8799999999999,Midwest Distribution Center,220,54,27,Britannia Trade Distributors,0
+ORD-10929,2025-10-05,1019,Women's Apparel Item #4,Women's Apparel,4,465.04,39.68000000000001,West Coast Gateway Center,307,65,32,Pacific Freight Solutions,1
+ORD-10930,2025-07-20,1012,Men's Apparel Item #2,Men's Apparel,12,2053.92,452.6900000000003,West Coast Gateway Center,300,63,31,IndoPacific Goods,0
+ORD-10931,2025-05-11,1001,Fitness Equipment Item #1,Fitness Equipment,8,2345.2,20.559999999999945,Midwest Distribution Center,308,65,32,Global Tech Sourcing,0
+ORD-10932,2025-03-03,1031,Toys & Games Item #1,Toys & Games,3,561.3,291.92999999999995,European Central Depot,195,88,44,Nordic Supply Systems,2
+ORD-10933,2025-12-05,1048,Outdoor Gear Item #3,Outdoor Gear,1,235.83,63.58000000000001,Midwest Distribution Center,182,77,38,Nordic Supply Systems,8
+ORD-10934,2025-10-11,1023,Home Appliances Item #3,Home Appliances,4,1119.88,235.05000000000007,Midwest Distribution Center,206,123,61,Pacific Freight Solutions,0
+ORD-10935,2025-07-28,1008,Consumer Electronics Item #3,Consumer Electronics,4,544.04,192.70999999999992,Midwest Distribution Center,322,127,63,Global Tech Sourcing,0
+ORD-10936,2025-02-21,1025,Home Appliances Item #5,Home Appliances,7,3118.08,854.3799999999999,Midwest Distribution Center,236,101,50,IndoPacific Goods,0
+ORD-10937,2025-06-14,1032,Toys & Games Item #2,Toys & Games,8,617.2,30.160000000000025,Asia-Pacific Sorting Hub,325,125,62,Nordic Supply Systems,0
+ORD-10938,2025-06-30,1026,Footwear Item #1,Footwear,5,552.65,145.62,Midwest Distribution Center,158,128,64,Pacific Freight Solutions,3
+ORD-10939,2025-06-26,1029,Footwear Item #4,Footwear,7,747.46,396.2000000000001,European Central Depot,261,142,71,Apex Logistics & Supply,0
+ORD-10940,2025-10-27,1031,Toys & Games Item #1,Toys & Games,1,187.1,69.24999999999999,Midwest Distribution Center,196,88,44,EuroTrans Logistics,1
+ORD-10941,2025-03-14,1017,Women's Apparel Item #2,Women's Apparel,5,1607.45,266.8799999999999,Midwest Distribution Center,127,59,29,IndoPacific Goods,0
+ORD-10942,2025-03-27,1019,Women's Apparel Item #4,Women's Apparel,1,116.26,21.55,European Central Depot,318,65,32,LatAm Logistics Co,1
+ORD-10943,2025-04-06,1047,Outdoor Gear Item #2,Outdoor Gear,1,393.68,80.49000000000001,Midwest Distribution Center,97,111,55,EuroTrans Logistics,1
+ORD-10944,2025-07-08,1009,Consumer Electronics Item #4,Consumer Electronics,8,2924.24,1153.1499999999996,Asia-Pacific Sorting Hub,242,73,36,Pacific Freight Solutions,2
+ORD-10945,2025-09-08,1019,Women's Apparel Item #4,Women's Apparel,9,1046.34,36.96999999999992,Asia-Pacific Sorting Hub,216,65,32,IndoPacific Goods,0
+ORD-10946,2025-03-27,1049,Outdoor Gear Item #4,Outdoor Gear,3,1040.07,404.3699999999999,Asia-Pacific Sorting Hub,115,129,64,AmeriCraft Manufacturing,0
+ORD-10947,2025-01-09,1021,Home Appliances Item #1,Home Appliances,7,1232.21,275.1600000000001,Midwest Distribution Center,240,64,32,IndoPacific Goods,0
+ORD-10948,2025-08-27,1029,Footwear Item #4,Footwear,6,640.68,307.57,European Central Depot,247,142,71,AmeriCraft Manufacturing,3
+ORD-10949,2025-11-03,1030,Footwear Item #5,Footwear,6,1963.74,146.11000000000013,European Central Depot,292,93,46,Nordic Supply Systems,3
+ORD-10950,2025-12-31,1001,Fitness Equipment Item #1,Fitness Equipment,1,293.15,61.19999999999999,Midwest Distribution Center,270,65,32,Global Tech Sourcing,1
+ORD-10951,2025-03-05,1024,Home Appliances Item #4,Home Appliances,8,971.92,205.80999999999997,Asia-Pacific Sorting Hub,273,64,32,Apex Logistics & Supply,1
+ORD-10952,2025-03-14,1022,Home Appliances Item #2,Home Appliances,2,640.58,153.24,West Coast Gateway Center,206,39,19,IndoPacific Goods,1
+ORD-10953,2025-04-18,1028,Footwear Item #3,Footwear,2,730.38,212.1,Asia-Pacific Sorting Hub,29,38,19,LatAm Logistics Co,0
+ORD-10954,2025-07-10,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,5,1469.1,57.37999999999988,West Coast Gateway Center,295,85,42,IndoPacific Goods,3
+ORD-10955,2025-11-01,1038,Office Supplies Item #3,Office Supplies,4,1244.04,508.48,West Coast Gateway Center,232,79,39,LatAm Logistics Co,0
+ORD-10956,2025-04-25,1017,Women's Apparel Item #2,Women's Apparel,4,1285.96,84.9100000000002,Midwest Distribution Center,88,59,29,Global Tech Sourcing,0
+ORD-10957,2025-02-03,1011,Men's Apparel Item #1,Men's Apparel,1,161.42,13.309999999999974,European Central Depot,217,42,21,Britannia Trade Distributors,0
+ORD-10958,2025-08-09,1026,Footwear Item #1,Footwear,5,552.65,145.62,Midwest Distribution Center,322,128,64,Britannia Trade Distributors,0
+ORD-10959,2025-02-17,1010,Consumer Electronics Item #5,Consumer Electronics,1,135.87,37.41000000000001,European Central Depot,251,127,63,LatAm Logistics Co,0
+ORD-10960,2025-06-19,1006,Consumer Electronics Item #1,Consumer Electronics,1,259.14,64.94,Midwest Distribution Center,52,119,59,Apex Logistics & Supply,1
+ORD-10961,2025-09-27,1018,Women's Apparel Item #3,Women's Apparel,10,3512.8,1562.6200000000006,West Coast Gateway Center,80,139,69,Britannia Trade Distributors,0
+ORD-10962,2025-06-23,1019,Women's Apparel Item #4,Women's Apparel,12,1395.12,119.04999999999971,European Central Depot,241,65,32,Apex Logistics & Supply,1
+ORD-10963,2025-08-25,1043,Smartphones & Accessories Item #3,Smartphones & Accessories,12,3525.84,666.5900000000001,Midwest Distribution Center,28,85,42,SinoExport Group,0
+ORD-10964,2025-09-04,1045,Smartphones & Accessories Item #5,Smartphones & Accessories,7,2772.0,809.9699999999998,Asia-Pacific Sorting Hub,339,94,47,SinoExport Group,0
+ORD-10965,2025-02-03,1011,Men's Apparel Item #1,Men's Apparel,1,161.42,21.379999999999967,Midwest Distribution Center,209,42,21,Nordic Supply Systems,0
+ORD-10966,2025-10-18,1048,Outdoor Gear Item #3,Outdoor Gear,1,235.83,51.79000000000002,West Coast Gateway Center,138,77,38,Nordic Supply Systems,0
+ORD-10967,2025-01-05,1013,Men's Apparel Item #3,Men's Apparel,12,4393.2,1561.3199999999997,European Central Depot,324,98,49,EuroTrans Logistics,1
+ORD-10968,2025-07-20,1048,Outdoor Gear Item #3,Outdoor Gear,7,1650.81,445.06,West Coast Gateway Center,242,77,38,LatAm Logistics Co,0
+ORD-10969,2025-08-02,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,10,199.9,50.420000000000016,European Central Depot,128,117,58,Global Tech Sourcing,1
+ORD-10970,2025-01-03,1038,Office Supplies Item #3,Office Supplies,1,311.01,111.57,European Central Depot,240,79,39,AmeriCraft Manufacturing,0
+ORD-10971,2025-11-04,1002,Fitness Equipment Item #2,Fitness Equipment,8,972.24,47.46999999999992,West Coast Gateway Center,119,43,21,LatAm Logistics Co,1
+ORD-10972,2025-08-08,1035,Toys & Games Item #5,Toys & Games,6,662.4,330.6,East Coast Logistics Hub,255,95,47,Pacific Freight Solutions,3
+ORD-10973,2025-05-28,1014,Men's Apparel Item #4,Men's Apparel,9,623.7,201.33000000000004,West Coast Gateway Center,337,40,20,EuroTrans Logistics,1
+ORD-10974,2025-03-04,1012,Men's Apparel Item #2,Men's Apparel,9,1540.44,493.5600000000002,European Central Depot,256,63,31,Global Tech Sourcing,0
+ORD-10975,2025-02-14,1047,Outdoor Gear Item #2,Outdoor Gear,3,1181.04,300.53,Asia-Pacific Sorting Hub,185,111,55,Apex Logistics & Supply,0
+ORD-10976,2025-09-20,1049,Outdoor Gear Item #4,Outdoor Gear,4,1386.76,469.8200000000001,East Coast Logistics Hub,107,129,64,Nordic Supply Systems,0
+ORD-10977,2025-11-25,1036,Office Supplies Item #1,Office Supplies,4,918.72,426.7600000000001,European Central Depot,28,140,70,IndoPacific Goods,1
+ORD-10978,2025-02-19,1021,Home Appliances Item #1,Home Appliances,10,1760.3,393.0799999999999,East Coast Logistics Hub,252,64,32,IndoPacific Goods,0
+ORD-10979,2025-08-06,1016,Women's Apparel Item #1,Women's Apparel,1,400.17,130.68,Asia-Pacific Sorting Hub,38,54,27,AmeriCraft Manufacturing,0
+ORD-10980,2025-09-13,1005,Fitness Equipment Item #5,Fitness Equipment,12,1321.32,365.8700000000001,West Coast Gateway Center,218,33,16,LatAm Logistics Co,1
+ORD-10981,2025-06-20,1024,Home Appliances Item #4,Home Appliances,2,242.98,75.74999999999997,East Coast Logistics Hub,305,64,32,Global Tech Sourcing,0
+ORD-10982,2025-12-20,1046,Outdoor Gear Item #1,Outdoor Gear,9,3118.05,865.8400000000004,Asia-Pacific Sorting Hub,61,43,21,LatAm Logistics Co,2
+ORD-10983,2025-01-03,1009,Consumer Electronics Item #4,Consumer Electronics,8,2924.24,1299.3599999999997,East Coast Logistics Hub,250,73,36,Global Tech Sourcing,0
+ORD-10984,2025-02-23,1011,Men's Apparel Item #1,Men's Apparel,8,1291.36,235.58999999999992,Asia-Pacific Sorting Hub,74,42,21,EuroTrans Logistics,0
+ORD-10985,2025-05-02,1037,Office Supplies Item #2,Office Supplies,7,438.9,162.21999999999997,European Central Depot,323,131,65,Pacific Freight Solutions,1
+ORD-10986,2025-03-05,1018,Women's Apparel Item #3,Women's Apparel,5,1756.4,605.6700000000002,Asia-Pacific Sorting Hub,264,139,69,Pacific Freight Solutions,0
+ORD-10987,2025-01-21,1008,Consumer Electronics Item #3,Consumer Electronics,4,544.04,274.31999999999994,Midwest Distribution Center,46,127,63,Pacific Freight Solutions,1
+ORD-10988,2025-04-16,1001,Fitness Equipment Item #1,Fitness Equipment,3,879.45,139.6300000000001,East Coast Logistics Hub,341,65,32,Nordic Supply Systems,0
+ORD-10989,2025-06-30,1041,Smartphones & Accessories Item #1,Smartphones & Accessories,11,219.89,88.44999999999999,Midwest Distribution Center,260,117,58,EuroTrans Logistics,0
+ORD-10990,2025-04-15,1048,Outdoor Gear Item #3,Outdoor Gear,2,471.66,79.99000000000001,Asia-Pacific Sorting Hub,82,77,38,IndoPacific Goods,2
+ORD-10991,2025-12-19,1042,Smartphones & Accessories Item #2,Smartphones & Accessories,8,3199.04,1000.6999999999998,European Central Depot,148,128,64,Pacific Freight Solutions,2
+ORD-10992,2025-07-09,1033,Toys & Games Item #3,Toys & Games,12,3110.4,908.16,East Coast Logistics Hub,149,104,52,EuroTrans Logistics,1
+ORD-10993,2025-11-11,1017,Women's Apparel Item #2,Women's Apparel,11,3536.39,233.48999999999975,Asia-Pacific Sorting Hub,280,59,29,Pacific Freight Solutions,0
+ORD-10994,2025-08-06,1012,Men's Apparel Item #2,Men's Apparel,12,2053.92,452.6900000000003,West Coast Gateway Center,310,63,31,Global Tech Sourcing,1
+ORD-10995,2025-06-22,1016,Women's Apparel Item #1,Women's Apparel,8,3201.36,885.3699999999999,East Coast Logistics Hub,282,54,27,SinoExport Group,0
+ORD-10996,2025-10-01,1003,Fitness Equipment Item #3,Fitness Equipment,2,618.72,193.20000000000005,European Central Depot,235,41,20,Pacific Freight Solutions,0
+ORD-10997,2025-02-17,1018,Women's Apparel Item #3,Women's Apparel,4,1405.12,484.54,European Central Depot,70,139,69,Britannia Trade Distributors,3
+ORD-10998,2025-09-08,1035,Toys & Games Item #5,Toys & Games,7,772.8,347.05999999999995,East Coast Logistics Hub,61,95,47,EuroTrans Logistics,0
+ORD-10999,2025-02-19,1036,Office Supplies Item #1,Office Supplies,11,2526.48,920.94,East Coast Logistics Hub,108,140,70,EuroTrans Logistics,5
+ORD-11000,2025-03-10,1004,Fitness Equipment Item #4,Fitness Equipment,2,543.72,87.60999999999996,Midwest Distribution Center,197,41,20,IndoPacific Goods,0

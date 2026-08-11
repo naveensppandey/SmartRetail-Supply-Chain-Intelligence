@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,location,capacity
+201,East Coast Logistics Hub,"New York, USA",50000
+202,Midwest Distribution Center,"Chicago, USA",75000
+203,West Coast Gateway Center,"Los Angeles, USA",80000
+204,European Central Depot,"Frankfurt, Germany",60000
+205,Asia-Pacific Sorting Hub,Singapore,90000

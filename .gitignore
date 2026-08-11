@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+.ipynb_checkpoints/
+
+# Streaming Output & Checkpoints
+streaming/checkpoint/
+streaming/output/*
+!streaming/output/.gitkeep
+
+# Operating System
+.DS_Store
+Thumbs.db
+
+# Sensitive credentials
+.env
+*.pem
+*.key

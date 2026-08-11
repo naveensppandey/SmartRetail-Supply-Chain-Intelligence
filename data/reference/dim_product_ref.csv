@@ -1,0 +1,51 @@
+product_id,product_name,category_name,department_name,unit_price,unit_cost,reorder_level,safety_stock
+1001,Fitness Equipment Item #1,Fitness Equipment,Sports & Outdoors,293.15,231.95,65,32
+1002,Fitness Equipment Item #2,Fitness Equipment,Sports & Outdoors,121.53,91.29,43,21
+1003,Fitness Equipment Item #3,Fitness Equipment,Sports & Outdoors,309.36,150.89,41,20
+1004,Fitness Equipment Item #4,Fitness Equipment,Sports & Outdoors,271.86,214.46,41,20
+1005,Fitness Equipment Item #5,Fitness Equipment,Sports & Outdoors,110.11,68.61,33,16
+1006,Consumer Electronics Item #1,Consumer Electronics,Electronics,259.14,142.37,119,59
+1007,Consumer Electronics Item #2,Consumer Electronics,Electronics,252.05,182.19,105,52
+1008,Consumer Electronics Item #3,Consumer Electronics,Electronics,136.01,67.43,127,63
+1009,Consumer Electronics Item #4,Consumer Electronics,Electronics,365.53,203.11,73,36
+1010,Consumer Electronics Item #5,Consumer Electronics,Electronics,135.87,98.46,127,63
+1011,Men's Apparel Item #1,Men's Apparel,Apparel & Fashion,161.42,123.9,42,21
+1012,Men's Apparel Item #2,Men's Apparel,Apparel & Fashion,171.16,116.32,63,31
+1013,Men's Apparel Item #3,Men's Apparel,Apparel & Fashion,366.1,199.38,98,49
+1014,Men's Apparel Item #4,Men's Apparel,Apparel & Fashion,69.3,33.07,40,20
+1015,Men's Apparel Item #5,Men's Apparel,Apparel & Fashion,255.14,130.05,109,54
+1016,Women's Apparel Item #1,Women's Apparel,Apparel & Fashion,400.17,269.49,54,27
+1017,Women's Apparel Item #2,Women's Apparel,Apparel & Fashion,321.49,252.04,59,29
+1018,Women's Apparel Item #3,Women's Apparel,Apparel & Fashion,351.28,159.89,139,69
+1019,Women's Apparel Item #4,Women's Apparel,Apparel & Fashion,116.26,88.9,65,32
+1020,Women's Apparel Item #5,Women's Apparel,Apparel & Fashion,212.23,107.83,50,25
+1021,Home Appliances Item #1,Home Appliances,Home & Kitchen,176.03,127.92,64,32
+1022,Home Appliances Item #2,Home Appliances,Home & Kitchen,320.29,179.61,39,19
+1023,Home Appliances Item #3,Home Appliances,Home & Kitchen,279.97,207.21,123,61
+1024,Home Appliances Item #4,Home Appliances,Home & Kitchen,121.49,77.54,64,32
+1025,Home Appliances Item #5,Home Appliances,Home & Kitchen,445.44,256.57,101,50
+1026,Footwear Item #1,Footwear,Apparel & Fashion,110.53,75.88,128,64
+1027,Footwear Item #2,Footwear,Apparel & Fashion,352.56,253.78,34,17
+1028,Footwear Item #3,Footwear,Apparel & Fashion,365.19,240.88,38,19
+1029,Footwear Item #4,Footwear,Apparel & Fashion,106.78,50.18,142,71
+1030,Footwear Item #5,Footwear,Apparel & Fashion,327.29,237.48,93,46
+1031,Toys & Games Item #1,Toys & Games,Kids & Toys,187.1,89.79,88,44
+1032,Toys & Games Item #2,Toys & Games,Kids & Toys,77.15,57.95,125,62
+1033,Toys & Games Item #3,Toys & Games,Kids & Toys,259.2,183.52,104,52
+1034,Toys & Games Item #4,Toys & Games,Kids & Toys,201.37,119.97,76,38
+1035,Toys & Games Item #5,Toys & Games,Kids & Toys,110.4,49.78,95,47
+1036,Office Supplies Item #1,Office Supplies,Office & Business,229.68,122.99,140,70
+1037,Office Supplies Item #2,Office Supplies,Office & Business,62.7,36.39,131,65
+1038,Office Supplies Item #3,Office Supplies,Office & Business,311.01,183.89,79,39
+1039,Office Supplies Item #4,Office Supplies,Office & Business,181.0,81.7,97,48
+1040,Office Supplies Item #5,Office Supplies,Office & Business,124.37,75.41,150,75
+1041,Smartphones & Accessories Item #1,Smartphones & Accessories,Electronics,19.99,10.95,117,58
+1042,Smartphones & Accessories Item #2,Smartphones & Accessories,Electronics,399.88,214.81,128,64
+1043,Smartphones & Accessories Item #3,Smartphones & Accessories,Electronics,293.82,223.58,85,42
+1044,Smartphones & Accessories Item #4,Smartphones & Accessories,Electronics,83.8,66.94,122,61
+1045,Smartphones & Accessories Item #5,Smartphones & Accessories,Electronics,396.0,280.29,94,47
+1046,Outdoor Gear Item #1,Outdoor Gear,Sports & Outdoors,346.45,215.6,43,21
+1047,Outdoor Gear Item #2,Outdoor Gear,Sports & Outdoors,393.68,273.82,111,55
+1048,Outdoor Gear Item #3,Outdoor Gear,Sports & Outdoors,235.83,172.25,77,38
+1049,Outdoor Gear Item #4,Outdoor Gear,Sports & Outdoors,346.69,211.9,129,64
+1050,Outdoor Gear Item #5,Outdoor Gear,Sports & Outdoors,416.26,199.19,106,53
