@@ -77,18 +77,6 @@ The solution addresses critical business questions:
             (03_pyspark_processing.ipynb)
                          |
                          v
-          PYSPARK STRUCTURED STREAMING
-            File-Based Live Streaming
-           (streaming/retail_streaming.py)
-                         |
-            +------------+------------+
-            |                         |
-            v                         v
-     Sales Micro-Batches       Inventory Micro-Batches
-            |                         |
-            +------------+------------+
-                         |
-                         v
                 SQL SERVER DATABASE
               Star Schema Data Model
                (RetailSupplyChainDB)
@@ -196,52 +184,7 @@ The solution addresses critical business questions:
 
 ---
 
-## 17. Project Structure
-```
-Retail-Supply-Chain-Intelligence/
-│
-├── data/
-│   ├── raw/                      # Downloaded Kaggle dataset (dataco_supply_chain_raw.csv)
-│   ├── processed/                # Cleaned CSV (dataco_supply_chain_cleaned.csv)
-│   └── reference/                # Dimension reference files
-│
-├── notebooks/
-│   ├── 01_data_exploration.ipynb # Pandas/Seaborn EDA with 8 chart types
-│   ├── 02_data_cleaning.ipynb    # Quality profiling & data cleaning
-│   └── 03_pyspark_processing.ipynb # PySpark big data transformations
-│
-├── streaming/
-│   ├── input/                    # Incoming micro-batch stream event files
-│   ├── output/                   # Processed streaming micro-batch outputs
-│   ├── checkpoint/               # Streaming state checkpoints
-│   └── retail_streaming.py       # PySpark Structured Streaming engine
-│
-├── sql/
-│   ├── 01_create_database.sql   # Database creation script
-│   ├── 02_create_tables.sql     # Relational Star Schema DDL
-│   ├── 03_load_data.sql         # Data insertion & population script
-│   ├── 04_business_queries.sql  # 20 advanced business analysis queries
-│   └── 05_views.sql             # Analytical views for Power BI
-│
-├── powerbi/
-│   ├── Retail_Supply_Chain_Dashboard.pbix
-│   └── Retail_Supply_Chain_Dashboard_Documentation.md
-│
-├── reports/
-│   ├── Project_Report.docx      # 17-section Word executive report
-│   └── Project_Presentation.pptx# 12-slide PowerPoint presentation
-│
-├── screenshots/                 # High-res dashboard screenshots (01 to 06)
-├── scripts/                     # Automation helper scripts
-├── requirements.txt             # Python dependencies
-├── README.md                    # Project documentation
-├── .env.example                 # Environment variables template
-└── .gitignore                   # Git ignore file
-```
-
----
-
-## 18. How to Run the Project
+## 17. How to Run the Project
 
 ### Step 1: Environment Setup
 ```bash
@@ -278,15 +221,3 @@ python streaming/retail_streaming.py
 ```bash
 python scripts/load_sql_server.py
 ```
-
----
-
-## 19. Future Improvements & Roadmap
-- **Cloud Migration**: Transition storage and processing to AWS S3, Snowflake, and Azure Databricks.
-- **Machine Learning Integration**: Implement Prophet / XGBoost time-series forecasting for SKU-level demand prediction.
-- **Real-Time Kafka Messaging**: Connect stream reader directly to an Apache Kafka transaction topic.
-
----
-
-## 20. License
-Distributed under the MIT License. Free for educational, evaluation, and portfolio demonstration purposes.
